@@ -7,13 +7,18 @@
 <link href="../assets/css/all-nocdn.css" rel="stylesheet" type="text/css">
 <link href="../assets/css/ipython.min.css" rel="stylesheet" type="text/css">
 <link href="../assets/css/nikola_ipython.css" rel="stylesheet" type="text/css">
-<link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,900" rel="stylesheet">
-<meta name="theme-color" content="#5670d4">
+<meta name="theme-color" content="#1565c0">
 <meta name="generator" content="Nikola (getnikola.com)">
 <link rel="alternate" type="application/rss+xml" title="RSS" hreflang="en" href="../rss.xml">
 <link rel="canonical" href="https://laurentperrinet.github.io/sciblog/posts/2015-01-07-the-right-imports-in-a-notebook.html">
 <link rel="icon" href="favicon.svg" sizes="16x16">
-<!--[if lt IE 9]><script src="../assets/js/html5.js"></script><![endif]--><meta name="author" content="Laurent Perrinet">
+<!--[if lt IE 9]><script src="../assets/js/html5.js"></script><![endif]--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet">
+<meta name="keywords" content="Laurent Perrinet, computational neuroscience, predictive processing, visual perception, eye movements, saccades, visual illusions, motion clouds, spiking neural networks, neuromorphic computing, Python, deep learning, psychophysics, retina, retinotopy">
+<meta name="author" content="Laurent Perrinet">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Laurent Perrinet">
 <link rel="prev" href="2014-12-10_orientation_protocol.html" title="Recruiting different population ratios in V1 using orientation components: defining a protocol" type="text/html">
 <link rel="next" href="2015-01-16-rendering-3d-scenes-in-python.html" title="Rendering 3D scenes in python" type="text/html">
 <meta property="og:site_name" content="Scientific logbook">
@@ -121,7 +126,7 @@ I">
         
 
     </header><div class="e-content entry-content" itemprop="articleBody text">
-    <div class="cell border-box-sizing text_cell rendered" id="cell-id=5adbc710">
+    <div class="cell border-box-sizing text_cell rendered" id="cell-id=e86c434b">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -130,7 +135,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=e2b79001">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=59aebbe2">
 <div class="input">
 <div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
@@ -156,7 +161,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=0e747f1f">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=85b8fec6">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -166,7 +171,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=a00433ed">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=5889eda2">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -176,7 +181,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=f9034308">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=9e17584f">
 <div class="input">
 <div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
@@ -189,7 +194,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=881bbf51">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=67bf1baf">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -198,7 +203,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=af4a7d56">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=1d7c9ae3">
 <div class="input">
 <div class="prompt input_prompt">In [2]:</div>
 <div class="inner_cell">
@@ -221,7 +226,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=d37de3ab">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=757dc13a">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -231,7 +236,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=accd473b">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=1ca92f43">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -240,7 +245,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=9bc51ee4">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=a73cc1ef">
 <div class="input">
 <div class="prompt input_prompt">In [3]:</div>
 <div class="inner_cell">
@@ -255,7 +260,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=20f04b35">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=99c89ccb">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -264,7 +269,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=91a1dda9">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=5a7a9123">
 <div class="input">
 <div class="prompt input_prompt">In [4]:</div>
 <div class="inner_cell">
@@ -275,7 +280,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=ab3c80a8">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=1b6250b1">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -285,7 +290,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=052ce459">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=d2930728">
 <div class="input">
 <div class="prompt input_prompt">In [5]:</div>
 <div class="inner_cell">
@@ -298,7 +303,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=9e1173f6">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=7aa37aa5">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -307,7 +312,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=8c5637c2">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=3281fb2a">
 <div class="input">
 <div class="prompt input_prompt">In [6]:</div>
 <div class="inner_cell">
@@ -318,7 +323,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=388d6d2e">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=0db99392">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -327,7 +332,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=e8ba0190">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=a4a99225">
 <div class="input">
 <div class="prompt input_prompt">In [7]:</div>
 <div class="inner_cell">
@@ -338,7 +343,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=753e1536">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=d09a9188">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -348,7 +353,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=79c340c2">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=b840c8d4">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -357,7 +362,7 @@ I">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=7fb7fd4c">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=07af586f">
 <div class="input">
 <div class="prompt input_prompt">In [8]:</div>
 <div class="inner_cell">
@@ -390,7 +395,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=4c0856ea">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=58915c18">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -399,7 +404,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=952fbbef">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=2fb59d5c">
 <div class="input">
 <div class="prompt input_prompt">In [9]:</div>
 <div class="inner_cell">
@@ -431,7 +436,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=59a079af">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=1317ef58">
 <div class="input">
 <div class="prompt input_prompt">In [10]:</div>
 <div class="inner_cell">
@@ -444,7 +449,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=d9faf6b1">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=8ce25731">
 <div class="input">
 <div class="prompt input_prompt">In [11]:</div>
 <div class="inner_cell">
@@ -508,7 +513,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=7fd9fcbd">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=7a07a3b5">
 <div class="input">
 <div class="prompt input_prompt">In [13]:</div>
 <div class="inner_cell">

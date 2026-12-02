@@ -1152,3 +1152,761 @@ article .metadata {
     }
 }
 
+/* ============================================================
+   Laurent Perrinet — sciblog custom theme
+   Poppins (titles) + Lora (body), accent #1565c0
+   ============================================================ */
+
+:root {
+  --lp-accent: #1565c0;
+  --lp-accent-dark: #0d3b66;
+  --lp-accent-light: #e3f0fb;
+  --lp-ink: #212529;
+  --lp-muted: #6c757d;
+  --lp-bg: #fdfcf9;
+  --lp-card: #ffffff;
+  --lp-border: #e8e6df;
+  --lp-serif: "Lora", Georgia, "Times New Roman", serif;
+  --lp-sans: "Poppins", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--lp-bg);
+  color: var(--lp-ink);
+  font-family: var(--lp-serif);
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+
+/* ---------- Typography ---------- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--lp-sans);
+  font-weight: 600;
+  color: var(--lp-ink);
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+}
+
+h1 { font-size: clamp(1.9rem, 1.4rem + 2vw, 2.6rem); }
+h2 { font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2rem); }
+h3 { font-size: clamp(1.25rem, 1.1rem + 0.8vw, 1.5rem); }
+h4 { font-size: 1.2rem; }
+
+.blog-header-logo,
+#blog-title {
+  font-family: var(--lp-sans);
+  font-weight: 700;
+  font-size: 1.9rem;
+  color: var(--lp-accent) !important;
+  letter-spacing: -0.02em;
+}
+
+.blog-title {
+  font-family: var(--lp-sans);
+  font-weight: 700;
+  color: var(--lp-accent);
+}
+
+.blog-description {
+  font-family: var(--lp-serif);
+  color: var(--lp-muted);
+  font-style: italic;
+}
+
+.entry-title {
+  font-family: var(--lp-sans);
+  font-weight: 600;
+  font-size: 1.9rem;
+  line-height: 1.25;
+  margin-bottom: 0.35rem;
+}
+
+.entry-title a {
+  color: var(--lp-ink);
+  text-decoration: none;
+}
+
+.entry-title a:hover {
+  color: var(--lp-accent);
+}
+
+.display-4 {
+  font-family: var(--lp-sans);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.lead, p, li {
+  font-family: var(--lp-serif);
+}
+
+.lead {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: #3a3f44;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: var(--lp-accent);
+  text-decoration: none;
+}
+
+a:hover, a:focus {
+  color: var(--lp-accent-dark);
+  text-decoration: underline;
+}
+
+/* ---------- Header / nav ---------- */
+.blog-header {
+  background-color: var(--lp-bg);
+  border-bottom: 1px solid var(--lp-border);
+}
+
+.navbar {
+  background-color: var(--lp-bg) !important;
+  border-bottom: 1px solid var(--lp-border);
+  box-shadow: none;
+}
+
+.navbar-light .navbar-nav .nav-link {
+  font-family: var(--lp-sans);
+  font-weight: 500;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--lp-ink);
+  padding: 0.6rem 0.9rem;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .nav-link.active {
+  color: var(--lp-accent);
+}
+
+.navbar-light .navbar-nav .nav-link.active {
+  font-weight: 600;
+}
+
+.navbar-toggler {
+  border-color: var(--lp-border);
+}
+
+/* ---------- Featured / cards ---------- */
+.jumbotron {
+  background: linear-gradient(135deg, var(--lp-accent-dark) 0%, var(--lp-accent) 100%) !important;
+  color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(13, 59, 102, 0.18);
+}
+
+.jumbotron .text-white,
+.jumbotron h1,
+.jumbotron h2,
+.jumbotron h3,
+.jumbotron .lead {
+  color: #fff !important;
+}
+
+.jumbotron .lead {
+  opacity: 0.92;
+  font-family: var(--lp-serif);
+  font-size: 1.05rem;
+}
+
+.card {
+  background-color: var(--lp-card);
+  border: 1px solid var(--lp-border);
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(33, 37, 41, 0.05);
+  transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 26px rgba(33, 37, 41, 0.10);
+  transform: translateY(-2px);
+}
+
+.card h3 a {
+  color: var(--lp-ink);
+  font-family: var(--lp-sans);
+  font-weight: 600;
+}
+
+.card h3 a:hover {
+  color: var(--lp-accent);
+}
+
+.card-text {
+  font-family: var(--lp-serif);
+  color: #3a3f44;
+}
+
+/* ---------- Posts ---------- */
+article {
+  margin-bottom: 3.5rem;
+}
+
+.postindex article {
+  padding: 1.6rem 1.8rem;
+  background-color: var(--lp-card);
+  border: 1px solid var(--lp-border);
+  border-radius: 14px;
+  box-shadow: 0 2px 10px rgba(33, 37, 41, 0.04);
+  margin-bottom: 1.75rem;
+}
+
+.postindex .metadata {
+  color: var(--lp-muted);
+  font-family: var(--lp-sans);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+  margin-bottom: 1rem;
+}
+
+.postindex .metadata p {
+  margin: 0.15rem 0;
+}
+
+.postindex .byline,
+.postindex .dateline {
+  font-family: var(--lp-sans);
+}
+
+.postindex .entry-summary,
+.postindex .entry-content {
+  color: #3a3f44;
+  font-size: 1.05rem;
+  line-height: 1.75;
+}
+
+/* ---------- Tags ---------- */
+.tags > li a {
+  background-color: var(--lp-accent-light);
+  color: var(--lp-accent-dark);
+  font-family: var(--lp-sans);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-radius: 999px;
+  padding: 0.35em 0.85em;
+}
+
+.tags > li a:hover {
+  background-color: var(--lp-accent);
+  color: #fff;
+}
+
+/* ---------- Footer ---------- */
+.blog-footer,
+footer#footer {
+  background-color: #f4f2ec;
+  color: var(--lp-muted);
+  border-top: 1px solid var(--lp-border);
+  font-family: var(--lp-sans);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+/* ---------- Front index header ---------- */
+.front-index-header {
+  background: linear-gradient(135deg, #fff 0%, var(--lp-accent-light) 100%);
+  border: 1px solid var(--lp-border);
+  border-left: 5px solid var(--lp-accent);
+  border-radius: 14px;
+  padding: 1.8rem 2.2rem;
+  margin-bottom: 2.25rem;
+}
+
+.front-index-header h1 {
+  margin-top: 0;
+  font-size: 1.75rem;
+  color: var(--lp-accent-dark);
+}
+
+.front-index-header p {
+  margin-bottom: 0.5rem;
+  color: #3a3f44;
+}
+
+/* ---------- Code ---------- */
+code, pre {
+  font-family: "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+code {
+  background-color: #f1efe9;
+  color: #b03060;
+  padding: 0.15em 0.4em;
+  border-radius: 4px;
+  font-size: 0.9em;
+}
+
+pre {
+  background-color: #f7f5ef;
+  border: 1px solid var(--lp-border);
+  border-radius: 10px;
+  padding: 1rem 1.25rem;
+  line-height: 1.6;
+}
+
+pre code {
+  background-color: transparent;
+  color: var(--lp-ink);
+  padding: 0;
+}
+
+/* ---------- Blockquotes ---------- */
+blockquote {
+  font-family: var(--lp-serif);
+  font-style: italic;
+  border-left: 4px solid var(--lp-accent);
+  padding-left: 1.25rem;
+  color: #3a3f44;
+}
+
+/* ---------- Tables ---------- */
+table {
+  font-size: 0.95rem;
+}
+
+/* ---------- Pagination / pager ---------- */
+.blog-pagination > .btn {
+  font-family: var(--lp-sans);
+  border-radius: 999px;
+  border: 1px solid var(--lp-border);
+  color: var(--lp-ink);
+}
+
+.blog-pagination > .btn:hover {
+  border-color: var(--lp-accent);
+  color: var(--lp-accent);
+}
+
+/* ---------- Accessibility ---------- */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible {
+  outline: 3px solid var(--lp-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+::selection {
+  background-color: var(--lp-accent-light);
+  color: var(--lp-accent-dark);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 767px) {
+  body {
+    font-size: 1.05rem;
+    line-height: 1.7;
+  }
+
+  .blog-header-logo,
+  #blog-title {
+    font-size: 1.4rem;
+  }
+
+  .entry-title {
+    font-size: 1.5rem;
+  }
+
+  .postindex article {
+    padding: 1.2rem 1.1rem;
+  }
+
+  .front-index-header {
+    padding: 1.3rem 1.2rem;
+  }
+
+  .front-index-header h1 {
+    font-size: 1.4rem;
+  }
+
+  .jumbotron {
+    border-radius: 12px;
+  }
+}
+
+@media (min-width: 768px) {
+  .container {
+    max-width: 1080px;
+  }
+}
+
+/* ---------- Start page: intro box + featured stack ---------- */
+.front-index-header {
+  margin-bottom: 2rem;
+}
+
+.jumbotron {
+  margin-top: 0;
+}
+
+.jumbotron + .row,
+.jumbotron ~ .row {
+  margin-top: 0.5rem;
+}
+
+.postindex {
+  margin-top: 1.75rem;
+}
+
+/* ---------- Tag graph (categories page) ---------- */
+.tag-graph-section {
+  background-color: var(--lp-card);
+  border: 1px solid var(--lp-border);
+  border-radius: 16px;
+  padding: 1.6rem 1.6rem 1.2rem;
+  margin: 1.5rem 0 2.5rem;
+  box-shadow: 0 4px 18px rgba(33, 37, 41, 0.05);
+}
+
+.tag-graph-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.tag-graph-head h2 {
+  font-size: 1.35rem;
+  margin: 0;
+  color: var(--lp-accent-dark);
+}
+
+.tag-graph-note {
+  color: var(--lp-muted);
+  font-family: var(--lp-serif);
+  font-size: 0.92rem;
+  line-height: 1.55;
+  margin: 0;
+  max-width: 46rem;
+}
+
+.tag-graph-controls {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.tag-graph-zoom,
+.tag-graph-reset {
+  font-family: var(--lp-sans);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.35rem 0.85rem;
+  border-radius: 999px;
+  border: 1px solid var(--lp-border);
+  background: #fff;
+  color: var(--lp-ink);
+  cursor: pointer;
+  transition: background 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.tag-graph-zoom:hover,
+.tag-graph-reset:hover {
+  border-color: var(--lp-accent);
+  color: var(--lp-accent);
+  background: var(--lp-accent-light);
+}
+
+.tag-graph-viewport {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  background: linear-gradient(180deg, #fbfaf6 0%, #f4f2ec 100%);
+  border: 1px solid var(--lp-border);
+  overflow: hidden;
+}
+
+#tag-graph {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 72vh;
+  cursor: grab;
+  touch-action: none;
+}
+
+#tag-graph:active {
+  cursor: grabbing;
+}
+
+.tag-graph-edge {
+  stroke: #b9c8d8;
+  stroke-opacity: 0.55;
+  stroke-linecap: round;
+  transition: stroke-opacity 0.15s ease, stroke 0.15s ease;
+}
+
+.tag-graph-edge.dim {
+  stroke-opacity: 0.08;
+}
+
+.tag-graph-edge.hot {
+  stroke: var(--lp-accent);
+  stroke-opacity: 0.9;
+}
+
+.tag-graph-node {
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.tag-graph-node:focus {
+  outline: none;
+}
+
+.tag-graph-node:focus .tag-graph-circle {
+  stroke: var(--lp-accent);
+  stroke-width: 4;
+}
+
+.tag-graph-circle {
+  fill: var(--lp-accent);
+  stroke: #fff;
+  stroke-width: 2;
+  transition: fill 0.15s ease, r 0.15s ease;
+}
+
+.tag-graph-node:hover .tag-graph-circle,
+.tag-graph-node:focus .tag-graph-circle {
+  fill: var(--lp-accent-dark);
+}
+
+.tag-graph-node.dim {
+  opacity: 0.28;
+}
+
+.tag-graph-label {
+  font-family: var(--lp-sans);
+  font-size: 11.5px;
+  font-weight: 500;
+  fill: #3a3f44;
+  paint-order: stroke;
+  stroke: #fdfcf9;
+  stroke-width: 3.5px;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.tag-graph-node.dim .tag-graph-label {
+  fill: var(--lp-muted);
+}
+
+.tag-graph-tooltip {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  background: var(--lp-ink);
+  color: #fff;
+  font-family: var(--lp-sans);
+  font-size: 0.8rem;
+  line-height: 1.5;
+  padding: 0.6rem 0.85rem;
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+  z-index: 5;
+  max-width: 16rem;
+  text-align: center;
+}
+
+.tag-graph-tooltip strong {
+  display: block;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+}
+
+.tag-graph-tooltip-count {
+  display: block;
+  opacity: 0.75;
+  font-size: 0.72rem;
+  margin-bottom: 0.3rem;
+}
+
+.tag-graph-tooltip-related {
+  display: block;
+  font-size: 0.68rem;
+  opacity: 0.6;
+  margin-top: 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.tag-graph-tooltip-tag {
+  display: block;
+  font-size: 0.74rem;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+.tag-graph-tooltip-tag em {
+  font-style: normal;
+  opacity: 0.6;
+  font-size: 0.7rem;
+}
+
+@media (max-width: 767px) {
+  .tag-graph-section {
+    padding: 1.1rem 0.9rem 0.9rem;
+  }
+
+  .tag-graph-head h2 {
+    font-size: 1.15rem;
+  }
+
+  .tag-graph-label {
+    font-size: 13px;
+  }
+
+  .tag-graph-tooltip {
+    font-size: 0.72rem;
+    max-width: 13rem;
+  }
+}
+
+/* ---------- Search page: common searches ---------- */
+.pagefind-common {
+  background-color: var(--lp-card);
+  border: 1px solid var(--lp-border);
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  margin: 1rem 0 1.5rem;
+}
+
+.pagefind-common-title {
+  font-family: var(--lp-sans);
+  font-weight: 600;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--lp-muted);
+  margin: 0 0 0.6rem;
+}
+
+.pagefind-common-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.pagefind-common-chip {
+  font-family: var(--lp-sans);
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.4rem 0.95rem;
+  border-radius: 999px;
+  border: 1px solid var(--lp-border);
+  background: #fff;
+  color: var(--lp-ink);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.pagefind-common-chip:hover,
+.pagefind-common-chip:focus-visible {
+  border-color: var(--lp-accent);
+  background: var(--lp-accent-light);
+  color: var(--lp-accent-dark);
+  text-decoration: none;
+}
+
+/* ---------- Featured posts: vertical stack ---------- */
+.featured-stack {
+  display: block;
+}
+
+.featured-small-stack {
+  display: block;
+}
+
+.featured-small-card {
+  overflow: hidden;
+}
+
+.featured-small-card .card-body {
+  min-width: 0;
+  flex: 1 1 auto;
+}
+
+.featured-small-card .card-img-right {
+  flex: 0 0 auto;
+  max-width: 40%;
+  height: auto;
+  max-height: 250px;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+@media (max-width: 991.98px) {
+  .featured-small-card .card-img-right {
+    display: none;
+  }
+}
+
+.jumbotron .bootblog4-featured-large-image {
+  max-width: 100%;
+  object-fit: cover;
+}
+
+/* ---------- Featured ribbon ---------- */
+.featured-ribbon-host {
+  position: relative;
+  overflow: hidden;
+}
+
+.featured-ribbon {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 112px;
+  height: 112px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 3;
+}
+
+.featured-ribbon span {
+  position: absolute;
+  top: 26px;
+  right: -36px;
+  width: 150px;
+  transform: rotate(45deg);
+  background: linear-gradient(135deg, #fb923c 0%, #f97316 45%, #dc2626 100%);
+  color: #fff;
+  text-align: center;
+  font-family: var(--lp-sans);
+  font-weight: 700;
+  font-size: 0.66rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.34rem 0;
+  box-shadow: 0 3px 10px rgba(220, 38, 38, 0.4);
+}
+
+@media (max-width: 575.98px) {
+  .featured-ribbon {
+    width: 88px;
+    height: 88px;
+  }
+
+  .featured-ribbon span {
+    top: 22px;
+    right: -40px;
+    width: 120px;
+    font-size: 0.56rem;
+    padding: 0.3rem 0;
+  }
+}
+

@@ -7,13 +7,18 @@
 <link href="../assets/css/all-nocdn.css" rel="stylesheet" type="text/css">
 <link href="../assets/css/ipython.min.css" rel="stylesheet" type="text/css">
 <link href="../assets/css/nikola_ipython.css" rel="stylesheet" type="text/css">
-<link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,900" rel="stylesheet">
-<meta name="theme-color" content="#5670d4">
+<meta name="theme-color" content="#1565c0">
 <meta name="generator" content="Nikola (getnikola.com)">
 <link rel="alternate" type="application/rss+xml" title="RSS" hreflang="en" href="../rss.xml">
 <link rel="canonical" href="https://laurentperrinet.github.io/sciblog/posts/2014-10-20-chi-distribution.html">
 <link rel="icon" href="favicon.svg" sizes="16x16">
-<!--[if lt IE 9]><script src="../assets/js/html5.js"></script><![endif]--><meta name="author" content="Laurent Perrinet">
+<!--[if lt IE 9]><script src="../assets/js/html5.js"></script><![endif]--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet">
+<meta name="keywords" content="Laurent Perrinet, computational neuroscience, predictive processing, visual perception, eye movements, saccades, visual illusions, motion clouds, spiking neural networks, neuromorphic computing, Python, deep learning, psychophysics, retina, retinotopy">
+<meta name="author" content="Laurent Perrinet">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Laurent Perrinet">
 <link rel="prev" href="2014-10-16-how-can-i-display-an-image-in-the-terminal.html" title="How can I display an image in the terminal?" type="text/html">
 <link rel="next" href="2014-10-20-animation-in-a-notebook-using-holoviews.html" title="Animation in a notebook using holoviews" type="text/html">
 <meta property="og:site_name" content="Scientific logbook">
@@ -126,7 +131,7 @@ In [1]:
         
 
     </header><div class="e-content entry-content" itemprop="articleBody text">
-    <div class="cell border-box-sizing text_cell rendered" id="cell-id=be40f024">
+    <div class="cell border-box-sizing text_cell rendered" id="cell-id=4db8bf11">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -136,7 +141,7 @@ In [1]:
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=58e9780d">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=fa2c5c67">
 <div class="input">
 <div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
@@ -149,7 +154,7 @@ In [1]:
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=d6d76c88">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=69ef86e6">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -158,7 +163,7 @@ In [1]:
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=7c0d6e12">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=bdacb20b">
 <div class="input">
 <div class="prompt input_prompt">In [2]:</div>
 <div class="inner_cell">
@@ -170,7 +175,7 @@ In [1]:
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=0237371b">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=1fb30dab">
 <div class="input">
 <div class="prompt input_prompt">In [3]:</div>
 <div class="inner_cell">
@@ -191,7 +196,7 @@ In [1]:
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=1c4c2ad1">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=b692163c">
 <div class="input">
 <div class="prompt input_prompt">In [4]:</div>
 <div class="inner_cell">
@@ -202,7 +207,7 @@ In [1]:
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=33540a9b">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=39cfb67b">
 <div class="input">
 <div class="prompt input_prompt">In [5]:</div>
 <div class="inner_cell">
@@ -223,7 +228,7 @@ In [1]:
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=2752e320">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=580fc5dc">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -232,7 +237,7 @@ In [1]:
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=06588c9a">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=3605879b">
 <div class="input">
 <div class="prompt input_prompt">In [6]:</div>
 <div class="inner_cell">
@@ -261,7 +266,7 @@ In [1]:
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=853a662b">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=0c065a8a">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -271,7 +276,7 @@ Other visualizations for this distribution:</p>
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=26072fbf">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=08cb45ed">
 <div class="input">
 <div class="prompt input_prompt">In [7]:</div>
 <div class="inner_cell">
@@ -292,7 +297,7 @@ Other visualizations for this distribution:</p>
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=949a9170">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=9f9ade0c">
 <div class="input">
 <div class="prompt input_prompt">In [8]:</div>
 <div class="inner_cell">
@@ -313,7 +318,7 @@ Other visualizations for this distribution:</p>
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=c5d02460">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=7dc3e0b5">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -322,7 +327,7 @@ Other visualizations for this distribution:</p>
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=9cc77cac">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=58e2edbc">
 <div class="input">
 <div class="prompt input_prompt">In [19]:</div>
 <div class="inner_cell">
@@ -348,7 +353,7 @@ Other visualizations for this distribution:</p>
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=37a638ab">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=bffd05ad">
 <div class="input">
 <div class="prompt input_prompt">In [13]:</div>
 <div class="inner_cell">
@@ -359,7 +364,7 @@ Other visualizations for this distribution:</p>
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=96481bac">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=f8160498">
 <div class="input">
 <div class="prompt input_prompt">In [ ]:</div>
 <div class="inner_cell">

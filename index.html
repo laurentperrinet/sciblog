@@ -2,19 +2,24 @@
 <html prefix="og: http://ogp.me/ns# article: http://ogp.me/ns/article# " lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="description" content="This is my scientific logbook. Experiments happen here in an apparently random order, most of the time with more questions than answers... Do not hesitate to comment!">
+<meta name="description" content="Scientific logbook of Laurent Perrinet — computational neuroscience, predictive processing, visual perception, eye movements, spiking neural networks, neuromorphic computing, motion clouds, illusions, Python, deep learning. Experiments, figures and code behind the posts, in an apparently random order.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Scientific logbook</title>
 <link href="assets/css/all-nocdn.css" rel="stylesheet" type="text/css">
 <link href="assets/css/ipython.min.css" rel="stylesheet" type="text/css">
 <link href="assets/css/nikola_ipython.css" rel="stylesheet" type="text/css">
-<link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,900" rel="stylesheet">
-<meta name="theme-color" content="#5670d4">
+<meta name="theme-color" content="#1565c0">
 <meta name="generator" content="Nikola (getnikola.com)">
 <link rel="alternate" type="application/rss+xml" title="RSS" hreflang="en" href="rss.xml">
 <link rel="canonical" href="https://laurentperrinet.github.io/sciblog/">
 <link rel="icon" href="favicon.svg" sizes="16x16">
-<!--[if lt IE 9]><script src="assets/js/html5.js"></script><![endif]--><link rel="prefetch" href="posts/2026-07-31-pale-blue-dots.html" type="text/html">
+<!--[if lt IE 9]><script src="assets/js/html5.js"></script><![endif]--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet">
+<meta name="keywords" content="Laurent Perrinet, computational neuroscience, predictive processing, visual perception, eye movements, saccades, visual illusions, motion clouds, spiking neural networks, neuromorphic computing, Python, deep learning, psychophysics, retina, retinotopy">
+<meta name="author" content="Laurent Perrinet">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="prefetch" href="posts/2026-12-02-experimenting-delay-differential-equations-with-jitcdde.html" type="text/html">
 </head>
 <body>
 <a href="#content" class="sr-only sr-only-focusable">Skip to main content</a>
@@ -71,8 +76,29 @@
 </ul>
 </div>
 <!-- /.navbar-collapse -->
-</nav><div class="d-block">
-        <div class="jumbotron p-0 text-white rounded bg-dark">
+</nav>
+</div>
+
+<div class="container" id="content" role="main">
+    <div class="body-content">
+        <!--Body content-->
+        
+        
+        
+    
+        
+
+    
+        
+<div class="front-index-header">
+  <h1>Laurent Perrinet — Scientific logbook</h1>
+  <p>I am a researcher in computational neuroscience at the Institut de Neurosciences de la Timone (CNRS / Aix-Marseille Université). This blog collects experiments, figures and code around vision, perception, eye movements and spiking neural networks — common tools and ideas behind my research and talks.</p>
+  <p><a href="https://laurentperrinet.github.io">laurentperrinet.github.io</a> · <a href="mailto:laurent.perrinet@univ-amu.fr">laurent.perrinet@univ-amu.fr</a></p>
+</div>
+
+            <div class="featured-stack d-block">
+        <div class="jumbotron p-0 text-white rounded bg-dark featured-ribbon-host">
+            <div class="featured-ribbon" aria-hidden="true"><span>Featured</span></div>
             <div class="row bootblog4-featured-jumbotron-row">
                 <div class="col-md-6 p-3 p-md-4 pr-0 h-md-250 bootblog4-featured-text">
                     <h1 class="display-4 font-italic"><a class="text-white" href="posts/2018-11-05-statistics-of-the-natural-input-to-a-ring-model.html">Statistics of the natural input to a ring model</a></h1>
@@ -96,14 +122,14 @@ This is joint work with Hugo Ladret.</div>
             </div>
         </div>
 
-            <div class="row mb-2">
-                <div class="col-md-6">
-                    <div class="card flex-md-row mb-4 box-shadow h-md-250">
-                       <div class="card-body d-flex flex-column align-items-start">
-                           <h3 class="mb-0">
-                               <a class="text-dark" href="posts/2017-06-15-le-jeu-de-lurne.html">Le jeu de l'urne</a>
-                           </h3>
-                               <div class="card-text mb-auto bootblog4-featured-text">Lors de la visite au laboratoire d'une brillante élève de seconde (salut Lena !), nous avons inventé ensemble un petit jeu aux apparences simples mais aux implications surprenantes : le jeu de l'urne.
+            <div class="featured-small-stack">
+                <div class="card flex-md-row mb-4 box-shadow h-md-250 featured-small-card featured-ribbon-host">
+                    <div class="featured-ribbon" aria-hidden="true"><span>Featured</span></div>
+                    <div class="card-body d-flex flex-column align-items-start">
+                        <h3 class="mb-0">
+                            <a class="text-dark" href="posts/2017-06-15-le-jeu-de-lurne.html">Le jeu de l'urne</a>
+                        </h3>
+                        <div class="card-text mb-auto bootblog4-featured-text">Lors de la visite au laboratoire d'une brillante élève de seconde (salut Lena !), nous avons inventé ensemble un petit jeu aux apparences simples mais aux implications surprenantes : le jeu de l'urne.
 L'idée de départ : peut-on mesurer l'impulsivité d'une personne rien qu'en observant ses choix ? C'est le pari de ce jeu.
 Le principe¶Imaginez une urne opaque contenant autant de balles rouges que noires — disons 8 balles au total, 4 rouges, 4 noires. À chaque tour, vous avez deux options :
 
@@ -133,18 +159,16 @@ La première version¶Nous avons d'abord donné vie à ce jeu grâce au langage 
 
 
 Ici, nous allons essayer de l'analyser plus finement.</div>
-                               </div>
-                               <img class="card-img-right flex-auto d-none d-lg-block" src="https://laurentperrinet.github.io/sciblog/files/2015-12-08_cours_neurocomp/figures/questions.png" alt="Le jeu de l'urne">
+                    </div>
+                        <img class="card-img-right flex-auto d-none d-lg-block" src="https://laurentperrinet.github.io/sciblog/files/2015-12-08_cours_neurocomp/figures/questions.png" alt="Le jeu de l'urne">
 </div>
-                </div>
-
-               <div class="col-md-6">
-                    <div class="card flex-md-row mb-4 box-shadow h-md-250">
-                       <div class="card-body d-flex flex-column align-items-start">
-                           <h3 class="mb-0">
-                               <a class="text-dark" href="posts/2015-05-22-a-hitchhiker-guide-to-matching-pursuit.html">A hitchhiker guide to Matching Pursuit</a>
-                           </h3>
-                               <div class="card-text mb-auto bootblog4-featured-text">The Matching Pursuit algorithm is popular in signal processing and applies well to digital images.
+                <div class="card flex-md-row mb-4 box-shadow h-md-250 featured-small-card featured-ribbon-host">
+                    <div class="featured-ribbon" aria-hidden="true"><span>Featured</span></div>
+                    <div class="card-body d-flex flex-column align-items-start">
+                        <h3 class="mb-0">
+                            <a class="text-dark" href="posts/2015-05-22-a-hitchhiker-guide-to-matching-pursuit.html">A hitchhiker guide to Matching Pursuit</a>
+                        </h3>
+                        <div class="card-text mb-auto bootblog4-featured-text">The Matching Pursuit algorithm is popular in signal processing and applies well to digital images.
 I have contributed a python implementation and we will show here how we may use that for extracting a sparse set of edges from an image.
 
  
@@ -161,28 +185,36 @@ this will be exposed in the following book chapter (see also https://laurentperr
     publisher = {Wiley, New-York},
     year = {2015}
 }</div>
-                               </div>
-                               <img class="card-img-right flex-auto d-none d-lg-block" src="https://laurentperrinet.github.io/sciblog/files/2015-05-22-a-hitchhiker-guide-to-matching-pursuit/6370387703_5e718ea681_q_d.jpg" alt="A hitchhiker guide to Matching Pursuit">
+                    </div>
+                        <img class="card-img-right flex-auto d-none d-lg-block" src="https://laurentperrinet.github.io/sciblog/files/2015-05-22-a-hitchhiker-guide-to-matching-pursuit/6370387703_5e718ea681_q_d.jpg" alt="A hitchhiker guide to Matching Pursuit">
+</div>
+            </div>
+        </div>
+    <div class="postindex">
+            <article class="h-entry post-text" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title"><a href="posts/2026-12-02-experimenting-delay-differential-equations-with-jitcdde.html" class="u-url">Experimenting delay differential equations with jitCDDE</a></h1>
+                <div class="metadata">
+                    <p class="byline author vcard"><span class="byline-name fn" itemprop="author">
+                        Laurent Perrinet
+                    </span></p>
+            <p class="dateline">
+            <a href="posts/2026-12-02-experimenting-delay-differential-equations-with-jitcdde.html" rel="bookmark">
+            <time class="published dt-published" datetime="2026-12-02T10:57:00+01:00" itemprop="datePublished" title="2026-12-02 10:57">2026-12-02 10:57</time></a>
+            </p>
+                </div>
+            </header><div class="p-summary entry-summary">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=434b67c3">
+<div class="prompt input_prompt">
+</div>
+<div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<p>This post introduces <strong>jitCDDE</strong> (<em>just-in-time compilation for delay differential equations</em>), a Python library that takes a symbolic description of a delay differential equation (DDE), translates it into C code, compiles it on the fly and lets you integrate it from Python. It is designed in analogy to <a href="https://github.com/neurophysik/jitcode">jitCODE</a> (for ordinary differential equations) and implements the adaptive Bogacki–Shampine Runge–Kutta method of Thompson and Shampine.</p>
+<p><img alt="Teaser image" src="files/2026-12-02-jitcdde-mackey-glass.svg"></p>
+<p class="more"><a href="posts/2026-12-02-experimenting-delay-differential-equations-with-jitcdde.html">Read more…</a></p>
+</div>
+</div>
 </div>
                 </div>
-       </div>
-    </div>
-
-</div>
-
-<div class="container" id="content" role="main">
-    <div class="body-content">
-        <!--Body content-->
-        
-        
-        
-    
-        
-
-    
-        
-    <div class="postindex">
-            <article class="h-entry post-text" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title"><a href="posts/2026-07-31-pale-blue-dots.html" class="u-url">Flashlight illusion</a></h1>
+            </article><article class="h-entry post-text" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title"><a href="posts/2026-07-31-pale-blue-dots.html" class="u-url">Flashlight illusion</a></h1>
                 <div class="metadata">
                     <p class="byline author vcard"><span class="byline-name fn" itemprop="author">
                         Laurent Perrinet
@@ -3701,7 +3733,7 @@ year = {2016}
                 </div>
             </header><div class="p-summary entry-summary">
                     <div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=5adbc710">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=e86c434b">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3710,7 +3742,7 @@ year = {2016}
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=e2b79001">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=59aebbe2">
 <div class="input">
 <div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
@@ -3736,7 +3768,7 @@ year = {2016}
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=0e747f1f">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=85b8fec6">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3784,7 +3816,7 @@ year = {2016}
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=3e3323cb">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=50b63811">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3806,7 +3838,7 @@ year = {2016}
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=59037013">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=de15a6d3">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3829,7 +3861,7 @@ year = {2016}
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=90707d60">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=662ba550">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4543,7 +4575,7 @@ As such, Motion Clouds are ideal candidates because they are generated with rand
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=be40f024">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=4db8bf11">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4589,7 +4621,7 @@ As such, Motion Clouds are ideal candidates because they are generated with rand
                 </div>
             </header><div class="p-summary entry-summary">
                     <div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=e6c913c4">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=eab77aee">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4599,7 +4631,7 @@ As such, Motion Clouds are ideal candidates because they are generated with rand
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=1a102a20">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=abba4fad">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4679,7 +4711,7 @@ We are trying here to show some attempts to do the same with matplotlib or any o
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=315560cb">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=ab89dc30">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4918,7 +4950,7 @@ $\gamma (x) = \frac {1} {\sigma_2 \sqrt{2\pi}} \cdot e^{\frac {-(2(x-m_2))^{2}} 
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=3d52ef44">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=1fc9dd78">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -5061,7 +5093,7 @@ pip install --user neurotools
                 </div>
             </header><div class="p-summary entry-summary">
                     <div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=e41c49d9">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=be06aeff">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -5070,7 +5102,7 @@ pip install --user neurotools
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=29424b0c">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=126d25ea">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -5079,7 +5111,7 @@ pip install --user neurotools
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=7f2c65fb">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=52ad47ba">
 <div class="input">
 <div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
@@ -5090,7 +5122,7 @@ pip install --user neurotools
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=198785eb">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=09520444">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">

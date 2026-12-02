@@ -7,13 +7,18 @@
 <link href="../assets/css/all-nocdn.css" rel="stylesheet" type="text/css">
 <link href="../assets/css/ipython.min.css" rel="stylesheet" type="text/css">
 <link href="../assets/css/nikola_ipython.css" rel="stylesheet" type="text/css">
-<link href="https://fonts.googleapis.com/css?family=Playfair+Display:700,900" rel="stylesheet">
-<meta name="theme-color" content="#5670d4">
+<meta name="theme-color" content="#1565c0">
 <meta name="generator" content="Nikola (getnikola.com)">
 <link rel="alternate" type="application/rss+xml" title="RSS" hreflang="en" href="../rss.xml">
 <link rel="canonical" href="https://laurentperrinet.github.io/sciblog/posts/2014-11-15-reading-kml-my-tracks-files-in-ipython.html">
 <link rel="icon" href="favicon.svg" sizes="16x16">
-<!--[if lt IE 9]><script src="../assets/js/html5.js"></script><![endif]--><meta name="author" content="Laurent Perrinet">
+<!--[if lt IE 9]><script src="../assets/js/html5.js"></script><![endif]--><link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&amp;display=swap" rel="stylesheet">
+<meta name="keywords" content="Laurent Perrinet, computational neuroscience, predictive processing, visual perception, eye movements, saccades, visual illusions, motion clouds, spiking neural networks, neuromorphic computing, Python, deep learning, psychophysics, retina, retinotopy">
+<meta name="author" content="Laurent Perrinet">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="author" content="Laurent Perrinet">
 <link rel="prev" href="2014-11-10_reverse-phi-and-asymmetry-of-on-and-off-responses.html" title="Reverse-phi and Asymmetry of ON and OFF responses" type="text/html">
 <link rel="next" href="2014-11-22-reading-kml-my-tracks-files-in-ipython.html" title="Reading KML My Tracks files in ipython" type="text/html">
 <meta property="og:site_name" content="Scientific logbook">
@@ -114,7 +119,7 @@ Here, I am reviewing some methods to read a KML file, includ">
         
 
     </header><div class="e-content entry-content" itemprop="articleBody text">
-    <div class="cell border-box-sizing text_cell rendered" id="cell-id=90707d60">
+    <div class="cell border-box-sizing text_cell rendered" id="cell-id=662ba550">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -125,7 +130,7 @@ Here, I am reviewing some methods to read a KML file, includ">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=71def8a6">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=81ba3304">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -135,7 +140,7 @@ Here, I am reviewing some methods to read a KML file, includ">
 </div>
 </div>
 </div>!pip install fastkml
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=befe8c9e">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=bb64b836">
 <div class="input">
 <div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
@@ -150,7 +155,7 @@ Here, I am reviewing some methods to read a KML file, includ">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=fbcdb774">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=6d09423c">
 <div class="input">
 <div class="prompt input_prompt">In [2]:</div>
 <div class="inner_cell">
@@ -161,7 +166,7 @@ Here, I am reviewing some methods to read a KML file, includ">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=6ec99ca6">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=ada26f52">
 <div class="input">
 <div class="prompt input_prompt">In [3]:</div>
 <div class="inner_cell">
@@ -172,7 +177,7 @@ Here, I am reviewing some methods to read a KML file, includ">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=4becb8b4">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=d04f5541">
 <div class="input">
 <div class="prompt input_prompt">In [4]:</div>
 <div class="inner_cell">
@@ -194,7 +199,7 @@ Here, I am reviewing some methods to read a KML file, includ">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=f639e221">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=2bd40b5b">
 <div class="input">
 <div class="prompt input_prompt">In [5]:</div>
 <div class="inner_cell">
@@ -215,7 +220,7 @@ Here, I am reviewing some methods to read a KML file, includ">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=8845d180">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=d06d24a6">
 <div class="input">
 <div class="prompt input_prompt">In [6]:</div>
 <div class="inner_cell">
@@ -226,7 +231,7 @@ Here, I am reviewing some methods to read a KML file, includ">
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=0f4020ab">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=a497ea55">
 <div class="input">
 <div class="prompt input_prompt">In [7]:</div>
 <div class="inner_cell">
@@ -584,7 +589,7 @@ Date d'enregistrement : 27/04/2013 14:33
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=1642d640">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=abab8765">
 <div class="input">
 <div class="prompt input_prompt">In [8]:</div>
 <div class="inner_cell">
@@ -605,7 +610,7 @@ Date d'enregistrement : 27/04/2013 14:33
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=24148b39">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=35f60d28">
 <div class="input">
 <div class="prompt input_prompt">In [9]:</div>
 <div class="inner_cell">
@@ -616,7 +621,7 @@ Date d'enregistrement : 27/04/2013 14:33
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=111888b4">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=44efbbe0">
 <div class="input">
 <div class="prompt input_prompt">In [10]:</div>
 <div class="inner_cell">
@@ -627,7 +632,7 @@ Date d'enregistrement : 27/04/2013 14:33
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=055a3c4b">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=a1dd355b">
 <div class="input">
 <div class="prompt input_prompt">In [11]:</div>
 <div class="inner_cell">
@@ -648,7 +653,7 @@ Date d'enregistrement : 27/04/2013 14:33
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=3e3aea8d">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=2a6668ad">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -658,7 +663,7 @@ Date d'enregistrement : 27/04/2013 14:33
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=352585d1">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=d0e7bfef">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -668,7 +673,7 @@ Date d'enregistrement : 27/04/2013 14:33
 </div>
 </div>!brew install libkml
 !pip install libkml
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=c682d20d">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=32fbfa57">
 <div class="input">
 <div class="prompt input_prompt">In [30]:</div>
 <div class="inner_cell">
@@ -742,7 +747,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=9c069d36">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=20ac4126">
 <div class="input">
 <div class="prompt input_prompt">In [12]:</div>
 <div class="inner_cell">
@@ -755,7 +760,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=adae12cc">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=8184a4fe">
 <div class="input">
 <div class="prompt input_prompt">In [13]:</div>
 <div class="inner_cell">
@@ -766,7 +771,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=898bd686">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=86743c1c">
 <div class="input">
 <div class="prompt input_prompt">In [14]:</div>
 <div class="inner_cell">
@@ -778,7 +783,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=739263cc">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=51a4ec64">
 <div class="input">
 <div class="prompt input_prompt">In [15]:</div>
 <div class="inner_cell">
@@ -803,7 +808,7 @@ None
 </div>
 </div>for item in doc.iter():
     #print item.attrib
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=3a6de4b2">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=904d0949">
 <div class="input">
 <div class="prompt input_prompt">In [17]:</div>
 <div class="inner_cell">
@@ -820,7 +825,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=d0a92e17">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=0e464c4e">
 <div class="input">
 <div class="prompt input_prompt">In [18]:</div>
 <div class="inner_cell">
@@ -831,7 +836,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=873453fd">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=90792fca">
 <div class="input">
 <div class="prompt input_prompt">In [19]:</div>
 <div class="inner_cell">
@@ -854,7 +859,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=c9df8cd0">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=14060742">
 <div class="input">
 <div class="prompt input_prompt">In [20]:</div>
 <div class="inner_cell">
@@ -865,7 +870,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=da9d97d6">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=2be8cd50">
 <div class="input">
 <div class="prompt input_prompt">In [21]:</div>
 <div class="inner_cell">
@@ -892,7 +897,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=1ce93efa">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=bbd43c4b">
 <div class="input">
 <div class="prompt input_prompt">In [23]:</div>
 <div class="inner_cell">
@@ -985,7 +990,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=60ee6d51">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=4a35b538">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -995,7 +1000,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=2e221d2b">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=48867400">
 <div class="input">
 <div class="prompt input_prompt">In [26]:</div>
 <div class="inner_cell">
@@ -1138,7 +1143,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=d72a5f28">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=ecf84127">
 <div class="input">
 <div class="prompt input_prompt">In [28]:</div>
 <div class="inner_cell">
@@ -1149,7 +1154,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=ea5bc542">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=bb772c6c">
 <div class="input">
 <div class="prompt input_prompt">In [29]:</div>
 <div class="inner_cell">
@@ -1160,7 +1165,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=0c9b7234">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=1012c2f9">
 <div class="input">
 <div class="prompt input_prompt">In [30]:</div>
 <div class="inner_cell">
@@ -1171,7 +1176,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=3977e061">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=e5e290ef">
 <div class="input">
 <div class="prompt input_prompt">In [31]:</div>
 <div class="inner_cell">
@@ -1193,7 +1198,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=1030bf83">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=4c9f2e0b">
 <div class="input">
 <div class="prompt input_prompt">In [32]:</div>
 <div class="inner_cell">
@@ -1215,7 +1220,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=c74f1192">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=47edecc7">
 <div class="input">
 <div class="prompt input_prompt">In [33]:</div>
 <div class="inner_cell">
@@ -1227,7 +1232,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=7ee06e3b">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=3623c211">
 <div class="input">
 <div class="prompt input_prompt">In [34]:</div>
 <div class="inner_cell">
@@ -1249,7 +1254,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=6937e788">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=fbcda7cc">
 <div class="input">
 <div class="prompt input_prompt">In [35]:</div>
 <div class="inner_cell">
@@ -1274,7 +1279,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=6da8d0fd">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=7c83987d">
 <div class="input">
 <div class="prompt input_prompt">In [36]:</div>
 <div class="inner_cell">
@@ -1297,7 +1302,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=4cec8f51">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=ed834699">
 <div class="input">
 <div class="prompt input_prompt">In [40]:</div>
 <div class="inner_cell">
@@ -1322,7 +1327,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=b842d219">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=729c526d">
 <div class="input">
 <div class="prompt input_prompt">In [41]:</div>
 <div class="inner_cell">
@@ -1334,7 +1339,7 @@ None
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=286f68c9">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=a095c6e5">
 <div class="input">
 <div class="prompt input_prompt">In [42]:</div>
 <div class="inner_cell">
@@ -3819,7 +3824,7 @@ I was @ time  2013-04-27T13:20:06.999Z  @ position  5.39451 43.261919 64.9714279
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=739823b2">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=aec45a47">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3828,7 +3833,7 @@ I was @ time  2013-04-27T13:20:06.999Z  @ position  5.39451 43.261919 64.9714279
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=d2859f1c">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=d3ac9140">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3838,7 +3843,7 @@ I was @ time  2013-04-27T13:20:06.999Z  @ position  5.39451 43.261919 64.9714279
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=3a33f4c1">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=08aea640">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3847,7 +3852,7 @@ I was @ time  2013-04-27T13:20:06.999Z  @ position  5.39451 43.261919 64.9714279
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=5a7d681a">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=06b13369">
 <div class="input">
 <div class="prompt input_prompt">In [47]:</div>
 <div class="inner_cell">
@@ -3913,7 +3918,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=196d813f">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=a5399ab1">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3922,7 +3927,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=b3be4dba">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=f571296a">
 <div class="input">
 <div class="prompt input_prompt">In [43]:</div>
 <div class="inner_cell">
@@ -3935,7 +3940,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=f1be0cbf">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=1264b1f9">
 <div class="input">
 <div class="prompt input_prompt">In [44]:</div>
 <div class="inner_cell">
@@ -3949,7 +3954,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=05661fe1">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=4c12a72d">
 <div class="input">
 <div class="prompt input_prompt">In [45]:</div>
 <div class="inner_cell">
@@ -3962,7 +3967,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=9de60cc7">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=23a68fa1">
 <div class="input">
 <div class="prompt input_prompt">In [52]:</div>
 <div class="inner_cell">
@@ -3987,7 +3992,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=383d4c1d">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=b92585d1">
 <div class="input">
 <div class="prompt input_prompt">In [53]:</div>
 <div class="inner_cell">
@@ -4010,7 +4015,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=ed7a8cb7">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=9dcd2b1f">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4019,7 +4024,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=99551251">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=398a560a">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4028,7 +4033,7 @@ Cleaning up...
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=f07c2bd4">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=d8362050">
 <div class="input">
 <div class="prompt input_prompt">In [54]:</div>
 <div class="inner_cell">
