@@ -78,12 +78,28 @@ class TagGraph(SignalHandler):
         top_set = set(top_names)
         count_map = dict(top)
 
+        # Compute links relative to the overview page (e.g. "python.html"),
+        # exactly like the badge links in the template.  The signal carries
+        # the output path of the rendered page; fall back to the tag index.
+        output_name = data.get("output_name")
+        output_folder = site.config.get("OUTPUT_FOLDER")
+        if output_name and output_folder and output_name.startswith(output_folder):
+            url_part = output_name[len(output_folder) + 1:]
+        else:
+            url_part = "categories/index.html"
+        src = "/" + url_part
+
         nodes = []
         for name, count in top:
+            dst = site.link("tag", name, lang)
+            try:
+                link = site.url_replacer(src, dst, lang)
+            except Exception:
+                link = dst
             nodes.append({
                 "name": name,
                 "count": count,
-                "link": site.link("tag", name, lang),
+                "link": link,
             })
 
         edges = []

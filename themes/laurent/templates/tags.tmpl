@@ -145,9 +145,10 @@
         line.setAttribute("class", "tag-graph-edge");
         line.setAttribute("x1", e.source.x); line.setAttribute("y1", e.source.y);
         line.setAttribute("x2", e.target.x); line.setAttribute("y2", e.target.y);
-        line.setAttribute("stroke-width", Math.min(6, 1.2 + e.weight * 1.1));
+        var baseWidth = Math.min(6, 1.2 + e.weight * 1.1);
+        line.setAttribute("stroke-width", baseWidth);
         g.appendChild(line);
-        return { el: line, source: e.source, target: e.target, weight: e.weight };
+        return { el: line, source: e.source, target: e.target, weight: e.weight, baseWidth: baseWidth };
     });
 
     var nodeEls = nodes.map(function (n) {
@@ -178,8 +179,28 @@
     // Zoom
     var zoom = 1, panX = 0, panY = 0;
     var minZoom = 0.55, maxZoom = 2.6;
+    var baseLabelSize = 11.5;
     function applyTransform() {
         g.setAttribute("transform", "translate(" + panX + "," + panY + ") scale(" + zoom + ")");
+        // Adapt dots and labels to the zoom so they keep a constant screen size:
+        // at high zoom the layout spreads while the dots stay the same size,
+        // which avoids overlaps between neighbouring nodes.
+        nodeEls.forEach(function (o) {
+            var circle = o.el.querySelector("circle");
+            var text = o.el.querySelector("text");
+            if (circle) {
+                circle.setAttribute("r", o.node.radius / zoom);
+                circle.style.strokeWidth = (2 / zoom) + "px";
+            }
+            if (text) {
+                text.setAttribute("y", o.node.radius / zoom + 13 / zoom);
+                text.style.fontSize = (baseLabelSize / zoom) + "px";
+                text.style.strokeWidth = (3.5 / zoom) + "px";
+            }
+        });
+        edgeEls.forEach(function (e) {
+            e.el.setAttribute("stroke-width", e.baseWidth / zoom);
+        });
     }
     function setZoom(next, cx, cy) {
         next = Math.max(minZoom, Math.min(maxZoom, next));

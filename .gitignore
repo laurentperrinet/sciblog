@@ -58,3 +58,6 @@ templates_trace.log
 
 # node/npm (Pagefind search index builder)
 node_modules/
+
+# Hermes session files
+.hermes/
