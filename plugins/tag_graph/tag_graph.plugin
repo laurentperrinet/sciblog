@@ -1,0 +1,12 @@
+[Core]
+name = tag_graph
+module = tag_graph
+
+[Documentation]
+author = Laurent Perrinet
+version = 1.0
+website = https://laurentperrinet.github.io
+description = Inject a tag co-occurrence graph into the tags overview page
+
+[Nikola]
+PluginCategory = SignalHandler

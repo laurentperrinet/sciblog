@@ -1,0 +1,300 @@
+## -*- coding: utf-8 -*-
+<%inherit file="base.tmpl"/>
+
+<%block name="content">
+<h1>${title|h}</h1>
+
+% if tag_graph:
+<section class="tag-graph-section" aria-labelledby="tag-graph-title">
+    <div class="tag-graph-head">
+        <h2 id="tag-graph-title">Tag graph</h2>
+        <p class="tag-graph-note">
+            The size of a node is the number of posts that carry the tag; the closer two
+            tags are, the more posts they share. Hover a node to highlight its neighbours,
+            use the controls to zoom, and click to open the tag page.
+        </p>
+    </div>
+    <div class="tag-graph-controls" role="group" aria-label="Graph zoom controls">
+        <button type="button" class="tag-graph-zoom" data-zoom="in" aria-label="Zoom in">+</button>
+        <button type="button" class="tag-graph-zoom" data-zoom="out" aria-label="Zoom out">&minus;</button>
+        <button type="button" class="tag-graph-reset" aria-label="Reset zoom">Reset</button>
+    </div>
+    <div class="tag-graph-viewport" id="tag-graph-viewport">
+        <svg id="tag-graph" viewBox="0 0 1080 620" role="img" aria-label="Interactive tag co-occurrence graph"></svg>
+        <div id="tag-graph-tooltip" class="tag-graph-tooltip" hidden></div>
+    </div>
+    <noscript>
+        <p class="tag-graph-note">The interactive graph needs JavaScript; the full tag list below works without it.</p>
+    </noscript>
+</section>
+<script id="tag-graph-data" type="application/json">${tag_graph}</script>
+% endif
+
+% if cat_items:
+    % if items:
+        <h2>${messages("Categories")}</h2>
+    % endif
+    % for text, full_name, path, link, indent_levels, indent_change_before, indent_change_after in cat_hierarchy:
+        % for i in range(indent_change_before):
+            <ul class="list-inline">
+        % endfor
+        <li class="list-inline-item"><a class="reference badge badge-secondary" href="${link}">${text|h}</a>
+        % if indent_change_after <= 0:
+            </li>
+        % endif
+        % for i in range(-indent_change_after):
+            </ul>
+            % if i + 1 < len(indent_levels):
+                </li>
+            % endif
+        % endfor
+    % endfor
+    % if items:
+        <h2>${messages("Tags")}</h2>
+    % endif
+%endif
+% if items:
+    <ul class="list-inline">
+    % for text, link in items:
+        % if text not in hidden_tags:
+            <li class="list-inline-item"><a class="reference badge badge-secondary" href="${link}">${text|h}</a></li>
+        % endif
+    % endfor
+    </ul>
+% endif
+</%block>
+
+<%block name="extra_js">
+% if tag_graph:
+<script>
+(function () {
+    "use strict";
+    var viewport = document.getElementById("tag-graph-viewport");
+    var svg = document.getElementById("tag-graph");
+    if (!viewport || !svg) { return; }
+    var dataEl = document.getElementById("tag-graph-data");
+    var data;
+    try { data = JSON.parse(dataEl.textContent); } catch (e) { return; }
+    if (!data || !data.nodes || !data.nodes.length) { return; }
+
+    var W = 1080, H = 620;
+    var nodes = data.nodes.map(function (n, i) {
+        var angle = 2 * Math.PI * i / data.nodes.length;
+        var r = 210;
+        return {
+            name: n.name, link: n.link, count: n.count,
+            x: W / 2 + Math.cos(angle) * r, y: H / 2 + Math.sin(angle) * r,
+            vx: 0, vy: 0,
+            radius: 8 + Math.sqrt(n.count) * 3.2
+        };
+    });
+    var byName = {};
+    nodes.forEach(function (n) { byName[n.name] = n; });
+    var edges = (data.edges || []).map(function (e) {
+        return { source: byName[e.source], target: byName[e.target], weight: e.weight };
+    }).filter(function (e) { return e.source && e.target; });
+
+    // Deterministic force-directed layout (synchronous, no animation loop).
+    var iter = 240;
+    for (var step = 0; step < iter; step++) {
+        // repulsion
+        for (var i = 0; i < nodes.length; i++) {
+            for (var j = i + 1; j < nodes.length; j++) {
+                var a = nodes[i], b = nodes[j];
+                var dx = a.x - b.x, dy = a.y - b.y;
+                var d2 = dx * dx + dy * dy;
+                if (d2 < 1) { dx = (i - j) * 0.1; dy = (j - i) * 0.1; d2 = dx * dx + dy * dy + 1; }
+                var d = Math.sqrt(d2);
+                var force = 2600 / d2;
+                a.vx += dx / d * force; a.vy += dy / d * force;
+                b.vx -= dx / d * force; b.vy -= dy / d * force;
+            }
+        }
+        // springs along edges
+        edges.forEach(function (e) {
+            var a = e.source, b = e.target;
+            var dx = b.x - a.x, dy = b.y - a.y;
+            var d = Math.sqrt(dx * dx + dy * dy) || 1;
+            var target = 170 - Math.min(e.weight, 6) * 8;
+            var force = (d - target) * 0.02 * (0.5 + e.weight * 0.25);
+            a.vx += dx / d * force; a.vy += dy / d * force;
+            b.vx -= dx / d * force; b.vy -= dy / d * force;
+        });
+        // mild centreing
+        nodes.forEach(function (n) {
+            n.vx += (W / 2 - n.x) * 0.006;
+            n.vy += (H / 2 - n.y) * 0.006;
+        });
+        // integrate
+        nodes.forEach(function (n) {
+            n.vx *= 0.82; n.vy *= 0.82;
+            n.x += n.vx; n.y += n.vy;
+            n.x = Math.max(50, Math.min(W - 50, n.x));
+            n.y = Math.max(50, Math.min(H - 50, n.y));
+        });
+    }
+
+    // Build the SVG once; interactions only touch attributes.
+    var NS = "http://www.w3.org/2000/svg";
+    var g = document.createElementNS(NS, "g");
+    g.setAttribute("id", "tag-graph-zoom-group");
+    svg.appendChild(g);
+
+    var edgeEls = edges.map(function (e) {
+        var line = document.createElementNS(NS, "line");
+        line.setAttribute("class", "tag-graph-edge");
+        line.setAttribute("x1", e.source.x); line.setAttribute("y1", e.source.y);
+        line.setAttribute("x2", e.target.x); line.setAttribute("y2", e.target.y);
+        line.setAttribute("stroke-width", Math.min(6, 1.2 + e.weight * 1.1));
+        g.appendChild(line);
+        return { el: line, source: e.source, target: e.target, weight: e.weight };
+    });
+
+    var nodeEls = nodes.map(function (n) {
+        var grp = document.createElementNS(NS, "g");
+        grp.setAttribute("class", "tag-graph-node");
+        grp.setAttribute("transform", "translate(" + n.x + "," + n.y + ")");
+        grp.setAttribute("tabindex", "0");
+        grp.setAttribute("role", "link");
+        grp.setAttribute("aria-label", n.name + " (" + n.count + " posts)");
+        grp.setAttribute("data-name", n.name);
+
+        var circle = document.createElementNS(NS, "circle");
+        circle.setAttribute("r", n.radius);
+        circle.setAttribute("class", "tag-graph-circle");
+        grp.appendChild(circle);
+
+        var text = document.createElementNS(NS, "text");
+        text.setAttribute("y", n.radius + 13);
+        text.setAttribute("text-anchor", "middle");
+        text.setAttribute("class", "tag-graph-label");
+        text.textContent = n.name;
+        grp.appendChild(text);
+
+        g.appendChild(grp);
+        return { el: grp, node: n };
+    });
+
+    // Zoom
+    var zoom = 1, panX = 0, panY = 0;
+    var minZoom = 0.55, maxZoom = 2.6;
+    function applyTransform() {
+        g.setAttribute("transform", "translate(" + panX + "," + panY + ") scale(" + zoom + ")");
+    }
+    function setZoom(next, cx, cy) {
+        next = Math.max(minZoom, Math.min(maxZoom, next));
+        if (cx === undefined) { cx = W / 2; cy = H / 2; }
+        var k = next / zoom;
+        panX = cx - k * (cx - panX);
+        panY = cy - k * (cy - panY);
+        zoom = next;
+        applyTransform();
+    }
+    applyTransform();
+
+    viewport.addEventListener("wheel", function (ev) {
+        ev.preventDefault();
+        var rect = viewport.getBoundingClientRect();
+        var sx = W / rect.width;
+        var sy = H / rect.height;
+        var cx = (ev.clientX - rect.left) * sx;
+        var cy = (ev.clientY - rect.top) * sy;
+        setZoom(zoom * (ev.deltaY < 0 ? 1.12 : 1 / 1.12), cx, cy);
+    }, { passive: false });
+
+    document.querySelectorAll(".tag-graph-zoom").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+            setZoom(zoom * (btn.getAttribute("data-zoom") === "in" ? 1.3 : 1 / 1.3));
+        });
+    });
+    var resetBtn = document.querySelector(".tag-graph-reset");
+    if (resetBtn) {
+        resetBtn.addEventListener("click", function () {
+            zoom = 1; panX = 0; panY = 0; applyTransform();
+        });
+    }
+
+    // Tooltip + neighbour highlighting
+    var tooltip = document.getElementById("tag-graph-tooltip");
+    function neighboursOf(name) {
+        var out = [];
+        edges.forEach(function (e) {
+            if (e.source.name === name) out.push({ name: e.target.name, weight: e.weight });
+            else if (e.target.name === name) out.push({ name: e.source.name, weight: e.weight });
+        });
+        out.sort(function (a, b) { return b.weight - a.weight; });
+        return out;
+    }
+    function highlight(name) {
+        var neighbours = {};
+        neighbours[name] = true;
+        neighboursOf(name).forEach(function (n) { neighbours[n.name] = true; });
+        nodeEls.forEach(function (o) {
+            o.el.classList.toggle("dim", !neighbours[o.node.name]);
+        });
+        edgeEls.forEach(function (e) {
+            var on = e.source.name === name || e.target.name === name;
+            e.el.classList.toggle("dim", !on);
+            e.el.classList.toggle("hot", on);
+        });
+    }
+    function clearHighlight() {
+        nodeEls.forEach(function (o) { o.el.classList.remove("dim"); });
+        edgeEls.forEach(function (e) { e.el.classList.remove("dim", "hot"); });
+        tooltip.hidden = true;
+    }
+    function escapeHtml(s) {
+        return String(s).replace(/[&<>"']/g, function (c) {
+            return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+        });
+    }
+    function showTooltip(name, node) {
+        var neighbours = neighboursOf(name).slice(0, 5);
+        var html = "<strong>" + escapeHtml(name) + "</strong>";
+        html += "<span class=\"tag-graph-tooltip-count\">" + node.count + " post" + (node.count === 1 ? "" : "s") + "</span>";
+        if (neighbours.length) {
+            html += "<span class=\"tag-graph-tooltip-related\">Related:</span>";
+            neighbours.forEach(function (n) {
+                html += "<span class=\"tag-graph-tooltip-tag\">" + escapeHtml(n.name) +
+                    " <em>" + n.weight + "</em></span>";
+            });
+        } else {
+            html += "<span class=\"tag-graph-tooltip-related\">No other tag in this graph is shared.</span>";
+        }
+        tooltip.innerHTML = html;
+        tooltip.hidden = false;
+        var rect = viewport.getBoundingClientRect();
+        var scale = rect.width / W;
+        var tx = (node.x * zoom + panX) * scale;
+        var ty = (node.y * zoom + panY) * scale;
+        tooltip.style.left = Math.min(Math.max(tx, 80), rect.width - 80) + "px";
+        tooltip.style.top = Math.max(ty - 14, 10) + "px";
+    }
+
+    nodeEls.forEach(function (o) {
+        var node = o.node;
+        function enter() {
+            highlight(node.name);
+            showTooltip(node.name, node);
+        }
+        function leave() {
+            clearHighlight();
+        }
+        o.el.addEventListener("pointerenter", enter);
+        o.el.addEventListener("pointerleave", leave);
+        o.el.addEventListener("focus", enter);
+        o.el.addEventListener("blur", leave);
+        o.el.addEventListener("click", function () { window.location.href = node.link; });
+        o.el.addEventListener("keydown", function (ev) {
+            if (ev.key === "Enter" || ev.key === " ") {
+                ev.preventDefault();
+                window.location.href = node.link;
+            }
+        });
+    });
+
+    svg.addEventListener("pointerleave", clearHighlight);
+})();
+</script>
+% endif
+</%block>

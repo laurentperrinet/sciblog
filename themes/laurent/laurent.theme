@@ -1,0 +1,12 @@
+[Theme]
+engine = mako
+parent = bootblog4
+author = Laurent Perrinet
+author_url = https://laurentperrinet.github.io
+license = MIT
+based_on = Bootstrap 4 <http://getbootstrap.com/>, Bootstrap 4 blog example <http://getbootstrap.com/docs/4.0/examples/blog/>
+tags = bootstrap, personal
+
+[Family]
+family = bootblog4
+jinja_version = bootblog4-jinja

@@ -25,7 +25,7 @@ SITE_URL = "https://laurentperrinet.github.io/sciblog/"
 # If not set, defaults to SITE_URL
 # BASE_URL = "http://getnikola.com/"
 BLOG_EMAIL = "laurent.perrinet@univ-amu.fr"
-BLOG_DESCRIPTION = "This is my scientific logbook. Experiments happen here in an apparently random order, most of the time with more questions than answers... Do not hesitate to comment!"
+BLOG_DESCRIPTION = "Scientific logbook of Laurent Perrinet — computational neuroscience, predictive processing, visual perception, eye movements, spiking neural networks, neuromorphic computing, motion clouds, illusions, Python, deep learning. Experiments, figures and code behind the posts, in an apparently random order."
 
 # Nikola is multilingual!
 #
@@ -161,13 +161,12 @@ NAVIGATION_ALT_LINKS = {
 }
 
 # Name of the theme to use.
-THEME = "maupassant"
-THEME = "bootblog4"
+THEME = "laurent"
 
 # A theme color. In default themes, it might be displayed by some browsers as
 # the browser UI color (eg. Chrome on Android). Other themes might also use it
 # as an accent color (the default ones don’t). Must be a HEX value.
-THEME_COLOR = '#5670d4'
+THEME_COLOR = '#1565c0'
 
 # Theme configuration. Fully theme-dependent. (translatable)
 # Samples for bootblog4 (enabled) and bootstrap4 (commented) follow.
@@ -593,7 +592,13 @@ HIDDEN_AUTHORS = ['Guest']
 # Optional HTML that displayed on “main” blog index.html files.
 # May be used for a greeting. (translatable)
 FRONT_INDEX_HEADER = {
-    DEFAULT_LANG: ''
+    DEFAULT_LANG: """
+<div class="front-index-header">
+  <h1>Laurent Perrinet — Scientific logbook</h1>
+  <p>I am a researcher in computational neuroscience at the Institut de Neurosciences de la Timone (CNRS / Aix-Marseille Université). This blog collects experiments, figures and code around vision, perception, eye movements and spiking neural networks — common tools and ideas behind my research and talks.</p>
+  <p><a href="https://laurentperrinet.github.io">laurentperrinet.github.io</a> · <a href="mailto:laurent.perrinet@univ-amu.fr">laurent.perrinet@univ-amu.fr</a></p>
+</div>
+"""
 }
 
 # Create per-month archives instead of per-year
@@ -1370,7 +1375,14 @@ PAGEFIND_LOG_LEVEL = "info"
 # Extra things you want in the pages HEAD tag. This will be added right
 # before </head>
 # (translatable)
-# EXTRA_HEAD_DATA = ""
+EXTRA_HEAD_DATA = """
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+<meta name="keywords" content="Laurent Perrinet, computational neuroscience, predictive processing, visual perception, eye movements, saccades, visual illusions, motion clouds, spiking neural networks, neuromorphic computing, Python, deep learning, psychophysics, retina, retinotopy">
+<meta name="author" content="Laurent Perrinet">
+<meta name="twitter:card" content="summary_large_image">
+"""
 # Google Analytics or whatever else you use. Added to the bottom of <body>
 # in the default template (base.tmpl).
 # (translatable)
