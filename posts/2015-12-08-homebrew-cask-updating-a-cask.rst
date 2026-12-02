@@ -2,7 +2,7 @@
 .. slug: 2015-12-08-homebrew-cask-updating-a-cask
 .. date: 2015-12-08 13:36:57
 .. type: text
-.. tags: macos, sciblog, homebrew
+.. tags: code, code/shell, shell, open-science
 
 - A new version of owncloud is out, I will try today to push that new infomation to http://caskroom.io/
 

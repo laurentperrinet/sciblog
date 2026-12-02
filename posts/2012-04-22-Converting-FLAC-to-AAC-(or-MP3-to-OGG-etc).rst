@@ -2,7 +2,7 @@
 .. slug: 2012-04-22-Converting-FLAC-to-AAC-(or-MP3-to-OGG-etc)
 .. date: 2012-04-22 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  the solution is

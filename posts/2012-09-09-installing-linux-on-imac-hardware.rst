@@ -2,7 +2,7 @@
 .. slug: 2012-09-09-installing-linux-on-imac-hardware
 .. date: 2012-09-09 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  on a 2007 imac that will slow to a crawl since mountain lion, I have

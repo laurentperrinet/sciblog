@@ -2,7 +2,7 @@
 .. slug: 2009-11-26-inkscape-native
 .. date: 2009-11-26 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  trying out

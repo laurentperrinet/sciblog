@@ -2,7 +2,7 @@
 .. slug: 2011-01-29-handling-processes-in-bash
 .. date: 2011-01-29 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  Give detailed information on all python processes:

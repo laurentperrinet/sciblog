@@ -1,0 +1,12 @@
+[Core]
+name = classify_tags_hierarchical
+module = hierarchical_tags
+
+[Documentation]
+author = Laurent Perrinet
+version = 1.0
+website = https://laurentperrinet.github.io
+description = Hierarchical tags (topic/subtopic) for the Nikola blog
+
+[Nikola]
+PluginCategory = Taxonomy

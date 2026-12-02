@@ -2,7 +2,7 @@
 .. slug: 2010-09-03-A-neurocentric-approach-to-Bayesian-inference
 .. date: 2010-09-03 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: neuroscience, neuroscience/free-energy, math/probability, python, open-science
 
 -  one-page paper arguing that Friston's free-energy view may not be
    complete. Some points made are

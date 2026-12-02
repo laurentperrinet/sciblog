@@ -2,7 +2,7 @@
 .. slug: 2011-02-22-Change-User-ID-and-Group-ID-in-Snow-Leopard
 .. date: 2011-02-22 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  find source and traget UID / GID using the ``id`` command on unix and

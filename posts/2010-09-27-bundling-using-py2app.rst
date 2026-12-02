@@ -2,7 +2,7 @@
 .. slug: 2010-09-27-bundling-using-py2app
 .. date: 2010-09-27 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/python, python, open-science
 
 .. TEASER_END
 .. warning::

@@ -2,7 +2,7 @@
 .. slug: 2010-01-27-The-original-eve
 .. date: 2010-01-27 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: outreach, outreach/grand-public, python, open-science
 
 
 -  one common statement in popular science when speaking about evolution

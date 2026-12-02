@@ -2,7 +2,7 @@
 .. slug: 2010-04-28-reStructuredText-rst-cheatsheet
 .. date: 2010-04-28 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  `http://docutils.sourceforge.net/docs/user/rst/cheatsheet.txt <http://docutils.sourceforge.net/docs/user/rst/cheatsheet.txt>`__

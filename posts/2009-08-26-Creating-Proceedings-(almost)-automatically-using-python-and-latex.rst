@@ -2,7 +2,7 @@
 .. slug: 2009-08-26-Creating-Proceedings-(almost)-automatically-using-python-and-latex
 .. date: 2009-08-26 13:36:57
 .. type: text
-.. tags: latex
+.. tags: code, code/shell, shell, python, open-science
 
 
 In order to produce proceedings for the

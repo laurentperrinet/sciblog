@@ -1,7 +1,7 @@
 .. title: Vim commands for moving around
 .. slug: 2014-05-15-vim-moving-around.rst
 .. date: 2014/05/15 11:20:10 UTC+02:00
-.. tags: vim
+.. tags: code, code/shell, shell, open-science
 .. link: 
 .. description: 
 .. type: text

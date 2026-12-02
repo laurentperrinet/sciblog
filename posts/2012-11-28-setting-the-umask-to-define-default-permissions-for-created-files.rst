@@ -2,7 +2,7 @@
 .. slug: 2012-11-28-setting-the-umask-to-define-default-permissions-for-created-files
 .. date: 2012-11-28 13:36:57
 .. type: text
-.. tags: int, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  the parameter to use is umask

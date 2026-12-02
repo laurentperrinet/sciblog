@@ -1467,7 +1467,11 @@ USE_TAG_METADATA = False
 # USE_BUNDLES = True
 
 # Plugins you don't want to use. Be careful :-)
-# DISABLED_PLUGINS = ["render_galleries"]
+# The core tags taxonomy is flat (has_hierarchy = False).  The custom
+# hierarchical_tags plugin re-registers the same "tag" taxonomy with
+# has_hierarchy = True, so hierarchical tag names such as "vision/illusions"
+# are rendered as a tree in the overview page.
+DISABLED_PLUGINS = ["classify_tags"]
 
 # Special settings to disable only parts of the indexes plugin.
 # Use with care.

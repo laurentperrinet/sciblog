@@ -2,7 +2,7 @@
 .. slug: 2016-11-04-homebrew-cask-creating-a-cask
 .. date: 2016-11-04 09:36:57
 .. type: text
-.. tags: macos, sciblog, homebrew
+.. tags: code, code/shell, shell, open-science
 
 A new version of https://nteract.io/ is out, I will try today to push that new infomation to http://caskroom.io/ by creating a new cask for this application.  I will base things on this :doc:`previous contribution <2015-12-08-homebrew-cask-updating-a-cask>` where I was simply editing an existing cask.
 

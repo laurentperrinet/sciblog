@@ -2,7 +2,7 @@
 .. slug: 2011-07-25-computational-and-theoretical-neuroscience
 .. date: 2011-07-25 13:36:57
 .. type: text
-.. tags: sciblog, computationalneuroscience
+.. tags: neuroscience, neuroscience/v1, python, open-science
 
 
 the poll

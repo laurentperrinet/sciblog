@@ -2,7 +2,7 @@
 .. slug: 2011-02-09-pmset-selecting-the-sleep-mode-in-Mac-Os-X
 .. date: 2011-02-09 13:36:57
 .. type: text
-.. tags: sciblog, macos
+.. tags: code, code/shell, shell, open-science
 
 .. warning::
 

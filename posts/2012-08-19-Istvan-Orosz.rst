@@ -2,7 +2,7 @@
 .. slug: 2012-08-19-Istvan-Orosz
 .. date: 2012-08-19 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: vision, vision/illusions, outreach/grand-public, python, open-science
 
 
 -  discovered this by looking to nemo > outis >

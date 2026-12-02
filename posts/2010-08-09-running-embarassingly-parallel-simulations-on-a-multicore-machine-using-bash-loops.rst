@@ -2,7 +2,7 @@
 .. slug: 2010-08-09-running-embarassingly-parallel-simulations-on-a-multicore-machine-using-bash-loops
 .. date: 2010-08-09 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  I need to run a single-processor experiment on some parameters, say N

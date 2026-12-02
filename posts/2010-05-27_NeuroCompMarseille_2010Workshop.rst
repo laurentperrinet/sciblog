@@ -2,7 +2,7 @@
 .. slug: 2010-05-27_NeuroCompMarseille_2010Workshop
 .. date: 2010-05-27 13:36:57
 .. type: text
-.. tags: sciblog, neurocomp
+.. tags: neuroscience, neuroscience/v1, outreach/cnrs, python, open-science
 
 
 .. raw:: html

@@ -2,7 +2,7 @@
 .. slug: 2008-12-05-duplicate-files
 .. date: 2008-12-05 13:36:57
 .. type: text
-.. tags: info, sciblog
+.. tags: code, code/shell, shell, open-science
 
 You may find yourself overwhelmed by files and in the need to keep the
 filesystem organized. If deleting is the best option, you may consider

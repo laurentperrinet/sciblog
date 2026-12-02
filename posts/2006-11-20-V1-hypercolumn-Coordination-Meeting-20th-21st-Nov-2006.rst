@@ -2,7 +2,7 @@
 .. slug: 2006-11-20-V1-hypercolumn-Coordination-Meeting-20th-21st-Nov-2006
 .. date: 2006-11-20 13:36:57
 .. type: text
-.. tags: facets, sciblog
+.. tags: neuroscience, neuroscience/area-v1, neuroscience/v1, python, open-science
 
 
 Subject: `Coordination

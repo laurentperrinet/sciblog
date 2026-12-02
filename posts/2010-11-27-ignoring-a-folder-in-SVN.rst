@@ -2,7 +2,7 @@
 .. slug: 2010-11-27-ignoring-a-folder-in-SVN
 .. date: 2010-11-27 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 -  simply issue
 

@@ -2,7 +2,7 @@
 .. slug: 2011-02-21-1010-64bit-AHCI-hosed-on-a-dell-T3500
 .. date: 2011-02-21 13:36:57
 .. type: text
-.. tags: sciblog, ubuntu
+.. tags: code, code/shell, shell, open-science
 
 
 .. warning::

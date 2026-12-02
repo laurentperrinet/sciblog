@@ -2,7 +2,7 @@
 .. slug: 2010-07-08-latex-within-moinmoin
 .. date: 2010-07-08 13:36:57
 .. type: text
-.. tags: moinmoin, sciblog, latex
+.. tags: code, code/shell, shell, open-science
 
 -  installation d'après
    `http://johannes.sipsolutions.net/Projects/new-moinmoin-latex <http://johannes.sipsolutions.net/Projects/new-moinmoin-latex>`__

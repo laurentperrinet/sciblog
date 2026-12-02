@@ -2,7 +2,7 @@
 .. slug: 2012-02-16-Tropique-intervention-Enghien
 .. date: 2012-02-16 13:36:57
 .. type: text
-.. tags: year12, tropique, sciblog
+.. tags: art, art/installations, art/nature, python, open-science
 
 
 -  `An experimentation and meeting about Tropique of Etienne

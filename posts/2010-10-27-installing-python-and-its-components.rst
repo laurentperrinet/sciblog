@@ -2,7 +2,7 @@
 .. slug: 2010-10-27-installing-python-and-its-components
 .. date: 2010-10-27 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/python, python, open-science
 
 
 -  Python is often pre-installed on your system or easy to download.

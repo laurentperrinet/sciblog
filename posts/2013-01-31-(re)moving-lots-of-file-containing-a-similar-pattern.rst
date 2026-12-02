@@ -2,7 +2,7 @@
 .. slug: 2013-01-31-(re)moving-lots-of-file-containing-a-similar-pattern
 .. date: 2013-01-31 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  I use `ownCloud <http://owncloud.org>`__ as a remplacement of

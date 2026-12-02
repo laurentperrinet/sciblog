@@ -2,7 +2,7 @@
 .. slug: 2012-03-13-Moving-Time-Machine-to-a-New-Hard-Drive
 .. date: 2012-03-13 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  There exist some solution to move a time machine data folder to a new

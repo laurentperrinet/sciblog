@@ -2,7 +2,7 @@
 .. slug: 2009-08-20-some-LaTeX-tips-drafts-links-margins-pdflatex
 .. date: 2009-08-20 13:36:57
 .. type: text
-.. tags: latex
+.. tags: code, code/shell, shell, open-science
 
 More ``\LaTeX`` tips...
 

@@ -2,7 +2,7 @@
 .. slug: 2012-04-30-rotating-a-video-using-ffmpeg
 .. date: 2012-04-30 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 Easy transformations of videos:
 

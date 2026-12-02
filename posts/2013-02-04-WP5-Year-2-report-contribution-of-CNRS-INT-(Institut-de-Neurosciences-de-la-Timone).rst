@@ -2,7 +2,7 @@
 .. slug: 2013-02-04-WP5-Year-2-report-contribution-of-CNRS-INT-(Institut-de-Neurosciences-de-la-Timone)
 .. date: 2013-02-04 13:36:57
 .. type: text
-.. tags: sciblog, brainscales
+.. tags: outreach, outreach/cnrs, python, open-science
 
 
 During the first year of BrainScaleS, we have concentrated on

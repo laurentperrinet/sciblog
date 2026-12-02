@@ -2,7 +2,7 @@
 .. slug: 2010-06-24-installing-SUMATRA
 .. date: 2010-06-24 13:36:57
 .. type: text
-.. tags: python, sciblog
+.. tags: code, code/shell, shell, open-science
 
 installing SUMATRA
 ==================

@@ -2,7 +2,7 @@
 .. slug: 2010-10-27-Master-M2-Sciences
 .. date: 2010-10-27 13:36:57
 .. type: text
-.. tags: talks, computationalneuroscience, sciblog
+.. tags: neuroscience, neuroscience/v1, python, open-science
 
 Neurosciences Computationelles : émergence dans des réseaux d'information
 =========================================================================

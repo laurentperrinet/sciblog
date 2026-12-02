@@ -2,7 +2,7 @@
 .. slug: 2006-11-30-Post-doctoral-Position-in-Computational-Neuroscience-Functional-Large-scale-Models-of-Visual-Motion-Perception-
 .. date: 2006-11-30 13:36:57
 .. type: text
-.. tags: facets, sciblog
+.. tags: neuroscience, neuroscience/area-v1, neuroscience/v1, vision/motion, python, open-science
 
 
 .. warning::

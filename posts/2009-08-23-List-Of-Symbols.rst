@@ -2,7 +2,7 @@
 .. slug: 2009-08-23-List-Of-Symbols
 .. date: 2009-08-23 13:36:57
 .. type: text
-.. tags: latex
+.. tags: code, code/shell, shell, open-science
 
 
 symbols

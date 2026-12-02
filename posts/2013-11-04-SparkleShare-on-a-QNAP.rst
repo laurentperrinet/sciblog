@@ -2,7 +2,7 @@
 .. slug: 2013-11-04-SparkleShare-on-a-QNAP
 .. date: 2013-11-04 13:36:57
 .. type: text
-.. tags: using, sciblog
+.. tags: code, code/shell, shell, open-science
 
 -  SparkleShare is a great alternative to DropBox
 -  Fetch the Dazzle script on

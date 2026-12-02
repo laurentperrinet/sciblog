@@ -2,7 +2,7 @@
 .. slug: 2012-03-25-going-back-to-simplicity-duckduckgo
 .. date: 2012-03-25 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: outreach, outreach/grand-public, python, open-science
 
 
 -  duckduckgo is a search engine as google was.

@@ -2,7 +2,7 @@
 .. slug: 2010-10-06-Emergence
 .. date: 2010-10-06 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: neuroscience, neuroscience/v1, python, open-science
 
 -  `http://fr.wikipedia.org/wiki/Emergence <http://fr.wikipedia.org/wiki/Emergence>`__
 

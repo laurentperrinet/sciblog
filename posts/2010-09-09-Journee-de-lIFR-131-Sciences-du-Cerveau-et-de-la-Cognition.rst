@@ -2,7 +2,7 @@
 .. slug: 2010-09-09-Journee-de-lIFR-131-Sciences-du-Cerveau-et-de-la-Cognition
 .. date: 2010-09-09 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: outreach, outreach/cnrs, python, open-science
 
 
 Aujourd'hui avait lieu la journée de l'IFR, pendant laquelle nous sommes

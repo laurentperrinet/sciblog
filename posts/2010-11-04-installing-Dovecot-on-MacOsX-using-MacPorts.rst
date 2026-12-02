@@ -2,7 +2,7 @@
 .. slug: 2010-11-04-installing-Dovecot-on-MacOsX-using-MacPorts
 .. date: 2010-11-04 13:36:57
 .. type: text
-.. tags: using, macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 .. TEASER_END
 .. warning::

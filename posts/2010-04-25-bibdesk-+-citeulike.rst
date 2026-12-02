@@ -2,7 +2,7 @@
 .. slug: 2010-04-25-bibdesk-+-citeulike
 .. date: 2010-04-25 13:36:57
 .. type: text
-.. tags: bibcloud, sciblog
+.. tags: code, code/shell, shell, open-science
 
 -  as described in
    `http://www.academicproductivity.com/2009/citeulike-bibdesk-sync-your-references-and-live-smarter/ <http://www.academicproductivity.com/2009/citeulike-bibdesk-sync-your-references-and-live-smarter/>`__

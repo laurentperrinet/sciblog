@@ -2,7 +2,7 @@
 .. slug: 2009-11-22-some-unix-tips
 .. date: 2009-11-22 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  find / -nouser te donneras tous les fichiers dont le nom du

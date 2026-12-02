@@ -2,7 +2,7 @@
 .. slug: 2009-12-09-Journal-Club-The-good-the-bad-and-the-NOISE
 .. date: 2009-12-09 13:36:57
 .. type: text
-.. tags: motionclouds, sciblog
+.. tags: vision, vision/motion, motionclouds, python, open-science
 
 
 -  I describe here different forms of

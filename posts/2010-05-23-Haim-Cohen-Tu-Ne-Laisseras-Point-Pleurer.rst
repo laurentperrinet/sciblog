@@ -2,7 +2,7 @@
 .. slug: 2010-05-23-Haim-Cohen-Tu-Ne-Laisseras-Point-Pleurer
 .. date: 2010-05-23 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: outreach, outreach/grand-public, python, open-science
 
 |http://ecx.images-amazon.com/images/I/31Rx4loOyhL._SL500_AA300_.jpg|
 

@@ -1,7 +1,7 @@
 .. title: Using scratch to illustrate the Flash-Lag Effect
 .. slug: 2016-01-20-using-scratch-to-illustrate-the-flash-lag-effect
 .. date: 2016-01-20 11:59:22 UTC+01:00
-.. tags: motion, public, openscience
+.. tags: outreach, outreach/neurostories, vision/illusions, python, open-science
 .. link: 
 .. description: 
 .. type: text

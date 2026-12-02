@@ -2,7 +2,7 @@
 .. slug: 2013-11-08-homebrew-cask-level-0-contributing-a-new-cask
 .. date: 2013-11-08 13:36:57
 .. type: text
-.. tags: homebrew, macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  homebrew casks are `a friendly homebrew-style CLI workflow for the

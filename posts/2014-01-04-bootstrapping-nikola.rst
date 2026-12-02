@@ -3,7 +3,7 @@
 .. date: 2014/01/04 14:15:23 UTC+02:00
 .. description: first post with Nikola
 .. type: text
-.. tags: nikola, python, demo, blog
+.. tags: outreach, outreach/blog, python, open-science
 .. link: http://getnikola.com
 
 

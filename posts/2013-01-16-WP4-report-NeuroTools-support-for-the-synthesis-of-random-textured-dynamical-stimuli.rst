@@ -2,7 +2,7 @@
 .. slug: 2013-01-16-WP4-report-NeuroTools-support-for-the-synthesis-of-random-textured-dynamical-stimuli
 .. date: 2013-01-16 13:36:57
 .. type: text
-.. tags: sciblog, brainscales
+.. tags: neuroscience, neuroscience/natural-scenes, python, open-science
 
 
 In the context of BrainScales, we

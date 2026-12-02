@@ -2,7 +2,7 @@
 .. slug: 2012-09-04-connecting-a-linux-client-to-a-QNAPs-LDAP-server
 .. date: 2012-09-04 13:36:57
 .. type: text
-.. tags: info, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  after installing a linux client, you usually wish to have the same

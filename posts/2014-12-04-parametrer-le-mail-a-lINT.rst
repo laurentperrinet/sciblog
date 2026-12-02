@@ -2,7 +2,7 @@
 .. slug: 2014-12-04-parametrer-le-mail-a-lINT
 .. date: 2014-12-04 13:36:57
 .. type: text
-.. tags: int, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  paramétrer un nouveau compte avec son adresse

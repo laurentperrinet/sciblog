@@ -2,7 +2,7 @@
 .. slug: 2011-01-18-ubuntu-starting-sshd-at-boot
 .. date: 2011-01-18 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  ssh server installed but not starting at boot (I certainly messed up

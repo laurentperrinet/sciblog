@@ -2,7 +2,7 @@
 .. slug: 2012-03-24-Type-your-paths-directly
 .. date: 2012-03-24 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  from

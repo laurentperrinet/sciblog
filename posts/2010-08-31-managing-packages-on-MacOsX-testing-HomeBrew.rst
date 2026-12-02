@@ -2,7 +2,7 @@
 .. slug: 2010-08-31-managing-packages-on-MacOsX-testing-HomeBrew
 .. date: 2010-08-31 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  a newcomer after fink and MacPorts:

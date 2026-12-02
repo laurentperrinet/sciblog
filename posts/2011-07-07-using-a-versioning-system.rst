@@ -2,7 +2,7 @@
 .. slug: 2011-07-07-using-a-versioning-system
 .. date: 2011-07-07 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 

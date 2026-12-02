@@ -2,7 +2,7 @@
 .. slug: 2012-03-05-Completely-disable-quarantine-of-downloaded-files
 .. date: 2012-03-05 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 +---------------------------------------------------------------------------------------------------------------------------------------------------------+

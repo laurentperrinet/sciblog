@@ -2,7 +2,7 @@
 .. slug: 2013-05-14-dropping-owncloud
 .. date: 2013-05-14 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  since about 6 months, I was using `ownCloud <http://owncloud.org>`__

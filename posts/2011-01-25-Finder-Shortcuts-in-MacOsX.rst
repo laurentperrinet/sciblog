@@ -2,7 +2,7 @@
 .. slug: 2011-01-25-Finder-Shortcuts-in-MacOsX
 .. date: 2011-01-25 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 -  ⇧⌘C: Computer
 -  ⇧⌘H: Home

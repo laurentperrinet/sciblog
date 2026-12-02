@@ -2,7 +2,7 @@
 .. slug: 2011-05-04-HomeBrew-compiling-a-python-toolchain
 .. date: 2011-05-04 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, python, open-science
 
 .. TEASER_END
 .. warning::

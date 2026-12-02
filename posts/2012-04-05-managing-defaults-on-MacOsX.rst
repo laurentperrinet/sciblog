@@ -2,7 +2,7 @@
 .. slug: 2012-04-05-managing-defaults-on-MacOsX
 .. date: 2012-04-05 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  when managing multiple machines, it is sometimes a pain to reset all

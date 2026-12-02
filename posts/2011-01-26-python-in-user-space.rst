@@ -2,7 +2,7 @@
 .. slug: 2011-01-26-python-in-user-space
 .. date: 2011-01-26 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/python, python, open-science
 
 -  with a setup.py package,
    `http://docs.python.org/install/index.html <http://docs.python.org/install/index.html>`__

@@ -2,7 +2,7 @@
 .. slug: 2013-03-25-using-tabs-in-vim
 .. date: 2013-03-25 13:36:57
 .. type: text
-.. tags: info, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  call vim to open more files

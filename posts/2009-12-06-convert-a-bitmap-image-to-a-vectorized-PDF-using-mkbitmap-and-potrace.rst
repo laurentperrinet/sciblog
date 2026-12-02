@@ -2,7 +2,7 @@
 .. slug: 2009-12-06-convert-a-bitmap-image-to-a-vectorized-PDF-using-mkbitmap-and-potrace
 .. date: 2009-12-06 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  to convert a bitmap image to a vectorized PDF, use

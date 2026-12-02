@@ -2,7 +2,7 @@
 .. slug: 2010-08-29-System-Updates
 .. date: 2010-08-29 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  install a package

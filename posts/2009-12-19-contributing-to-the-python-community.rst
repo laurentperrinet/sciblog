@@ -2,7 +2,7 @@
 .. slug: 2009-12-19-contributing-to-the-python-community
 .. date: 2009-12-19 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: outreach, outreach/open-science, python, open-science
 
 
 (or "would be hard to give as much as I took :-)" )

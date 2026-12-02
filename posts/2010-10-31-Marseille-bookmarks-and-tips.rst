@@ -2,7 +2,7 @@
 .. slug: 2010-10-31-Marseille-bookmarks-and-tips
 .. date: 2010-10-31 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: outreach, outreach/grand-public, python, open-science
 
 
 -  le velo

@@ -1,7 +1,7 @@
 .. title: SSH says 'Read from socket failed: Operation timed out'
 .. slug: 2014-02-10-ssh-says-read-from-socket-failed-operation-timed-out
 .. date: 2014/02/10 14:38:18
-.. tags: ssh, int
+.. tags: code, code/shell, shell, open-science
 .. link: 
 .. description: I report here a strange bug we had in establishing a SSH connection.
 .. type: text

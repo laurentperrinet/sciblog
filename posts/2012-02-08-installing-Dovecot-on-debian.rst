@@ -2,7 +2,7 @@
 .. slug: 2012-02-08-installing-Dovecot-on-debian
 .. date: 2012-02-08 13:36:57
 .. type: text
-.. tags: using, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  master howto:

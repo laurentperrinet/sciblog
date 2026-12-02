@@ -2,7 +2,7 @@
 .. slug: 2011-07-06-scripting-MoinMoin-to-get-change-or-rename-pages
 .. date: 2011-07-06 13:36:57
 .. type: text
-.. tags: moinmoin, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  MoinMoin is hugely useful for day to day use. Scripting is even

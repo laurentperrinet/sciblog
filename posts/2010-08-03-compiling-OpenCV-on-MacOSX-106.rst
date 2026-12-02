@@ -2,7 +2,7 @@
 .. slug: 2010-08-03-compiling-OpenCV-on-MacOSX-106
 .. date: 2010-08-03 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/python, python, open-science
 
 
 using macports

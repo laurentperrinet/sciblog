@@ -1,7 +1,7 @@
 .. title: removing files based on their date
 .. slug: 2013-02-20-removing-files-based-on-their-date
 .. date: 2013/02/20 16:18:42
-.. tags: find, oss
+.. tags: code, code/shell, shell, open-science
 .. link:
 .. description:
 .. type: text

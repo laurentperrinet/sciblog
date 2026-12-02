@@ -2,7 +2,7 @@
 .. slug: 2012-07-10-using-and-re-using-metadata-in-LaTeX
 .. date: 2012-07-10 13:36:57
 .. type: text
-.. tags: latex, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 Introduire des metas / Include meta keywords

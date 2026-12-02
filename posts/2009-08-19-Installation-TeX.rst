@@ -2,7 +2,7 @@
 .. slug: 2009-08-19-Installation-TeX
 .. date: 2009-08-19 13:36:57
 .. type: text
-.. tags: latex
+.. tags: code, code/shell, shell, open-science
 
 Some useful bits of ``\LaTeX`` code accumulated over the years...
 

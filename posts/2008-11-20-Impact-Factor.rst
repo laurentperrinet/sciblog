@@ -2,7 +2,7 @@
 .. slug: 2008-11-20-Impact-Factor
 .. date: 2008-11-20 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: outreach, outreach/grand-public, python, open-science
 
 Most researchers nowadays are judged based on their publication list and
 ---as a shortcut--- quantifically rated by their cumulative Impact

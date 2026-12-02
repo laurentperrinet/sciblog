@@ -2,7 +2,7 @@
 .. slug: 2010-04-07-using-grin
 .. date: 2010-04-07 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  I just discovered `grin <http://pypi.python.org/pypi/grin>`__, "grep

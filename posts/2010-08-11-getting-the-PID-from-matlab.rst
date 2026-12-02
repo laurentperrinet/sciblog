@@ -2,7 +2,7 @@
 .. slug: 2010-08-11-getting-the-PID-from-matlab
 .. date: 2010-08-11 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 -  I need the pid to know if one of the many simulations I run are still
    running. There's no native solution in matlab to my knowledge.

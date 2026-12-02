@@ -4,7 +4,7 @@
 .. date: 2005-10-29 14:15:23
 .. description: importing from moinmoin to nikola
 .. type: text
-.. tags: cnrs, craac
+.. tags: outreach, outreach/cnrs, outreach/blog, python, open-science
 
 CRAAC 2005
 ==========

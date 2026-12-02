@@ -2,7 +2,7 @@
 .. slug: 2007-10-22-Deliverable-M9-3-Workshop-for-definition-of-a-detailed-version-of-the-V1-hypercolumn-model
 .. date: 2007-10-22 13:36:57
 .. type: text
-.. tags: pynn, neuralensemble, facets, sciblog
+.. tags: neuroscience, neuroscience/area-v1, neuroscience/v1, python, open-science
 
 
 

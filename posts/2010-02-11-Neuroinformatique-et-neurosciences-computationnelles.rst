@@ -2,7 +2,7 @@
 .. slug: 2010-02-11-Neuroinformatique-et-neurosciences-computationnelles
 .. date: 2010-02-11 13:36:57
 .. type: text
-.. tags: computationalneuroscience
+.. tags: neuroscience, neuroscience/v1, python, open-science
 
 
 Le programme interdisciplinaire "Neuroinformatique et neurosciences

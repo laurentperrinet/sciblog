@@ -2,7 +2,7 @@
 .. slug: 2012-03-16-Creating-a-bootable-Debian-USB-flash-drive-on-MacOsX
 .. date: 2012-03-16 13:36:57
 .. type: text
-.. tags: info, macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  largely adapted from

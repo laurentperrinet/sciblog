@@ -2,7 +2,7 @@
 .. slug: 2013-06-12-updating-to-mactex-(texlive-for-mac)-version-2013
 .. date: 2013-06-12 13:36:57
 .. type: text
-.. tags: latex, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  mactex is not there yet, but pre-relaeses are.

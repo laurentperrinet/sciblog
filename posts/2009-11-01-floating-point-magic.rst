@@ -2,7 +2,7 @@
 .. slug: 2009-11-01-floating-point-magic
 .. date: 2009-11-01 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: math, math/probability, python, open-science
 
 
 -  bug or feature?

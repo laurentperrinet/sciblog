@@ -2,7 +2,7 @@
 .. slug: 2013-03-06-setting-some-conventions-common-in-Bibdesk-(to-work-with-bibtex-citeUlike)
 .. date: 2013-03-06 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  I found this set useful to collaborate:

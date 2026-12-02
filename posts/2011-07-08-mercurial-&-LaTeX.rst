@@ -2,7 +2,7 @@
 .. slug: 2011-07-08-mercurial-&-LaTeX
 .. date: 2011-07-08 13:36:57
 .. type: text
-.. tags: latex, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 

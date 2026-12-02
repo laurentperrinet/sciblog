@@ -2,7 +2,7 @@
 .. slug: 2012-04-17-transition-from-movie15sty-to-media9sty
 .. date: 2012-04-17 13:36:57
 .. type: text
-.. tags: latex, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  recently, a message popped-up :

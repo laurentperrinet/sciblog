@@ -2,7 +2,7 @@
 .. slug: 2010-12-20-Caps-Lock-what-a-useless-key
 .. date: 2010-12-20 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 |http://mkaz.com/archives/86/disable-caps-lock-on-mac-os-x/|

@@ -2,7 +2,7 @@
 .. slug: 2012-08-27-installing-Dovecot-on-QNAP
 .. date: 2012-08-27 13:36:57
 .. type: text
-.. tags: using, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  master howto:

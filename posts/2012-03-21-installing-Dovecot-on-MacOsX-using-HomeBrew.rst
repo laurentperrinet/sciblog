@@ -2,7 +2,7 @@
 .. slug: 2012-03-21-installing-Dovecot-on-MacOsX-using-HomeBrew
 .. date: 2012-03-21 13:36:57
 .. type: text
-.. tags: using, macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  master howto:

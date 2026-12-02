@@ -2,7 +2,7 @@
 .. slug: 2010-04-26-replacing-text-in-files
 .. date: 2010-04-26 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 using sed

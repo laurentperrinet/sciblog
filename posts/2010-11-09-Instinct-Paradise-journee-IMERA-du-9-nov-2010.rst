@@ -2,7 +2,7 @@
 .. slug: 2010-11-09-Instinct-Paradise-journee-IMERA-du-9-nov-2010
 .. date: 2010-11-09 13:36:57
 .. type: text
-.. tags: tropique, sciblog
+.. tags: art, art/installations, art/nature, python, open-science
 
 
 +-------------------------------------------------------------------------------------------------------------------------------------------------------------+

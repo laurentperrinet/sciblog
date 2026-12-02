@@ -2,7 +2,7 @@
 .. slug: 2010-04-08-Comment-creer-et-manipuler-les-donnees-scientifiques-autour-de-Numpy
 .. date: 2010-04-08 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/numpy, numpy, python, open-science
 
 
 -  accessible sur

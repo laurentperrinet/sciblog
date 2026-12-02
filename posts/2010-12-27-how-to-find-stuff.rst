@@ -2,7 +2,7 @@
 .. slug: 2010-12-27-how-to-find-stuff
 .. date: 2010-12-27 13:36:57
 .. type: text
-.. tags: info, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  the most simple command is ``locate`` :

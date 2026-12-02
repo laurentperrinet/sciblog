@@ -2,7 +2,7 @@
 .. slug: 2012-02-22-access-spawn
 .. date: 2012-02-22 13:36:57
 .. type: text
-.. tags: int, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  Finder / Pomme-K / smb://10.164.0.66

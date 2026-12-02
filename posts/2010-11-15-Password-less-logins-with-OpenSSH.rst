@@ -2,7 +2,7 @@
 .. slug: 2010-11-15-Password-less-logins-with-OpenSSH
 .. date: 2010-11-15 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 -  from
    `http://www.debian-administration.org/articles/152 <http://www.debian-administration.org/articles/152>`__

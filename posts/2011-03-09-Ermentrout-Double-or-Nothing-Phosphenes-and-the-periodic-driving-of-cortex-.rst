@@ -2,7 +2,7 @@
 .. slug: 2011-03-09-Ermentrout-Double-or-Nothing-Phosphenes-and-the-periodic-driving-of-cortex-
 .. date: 2011-03-09 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: neuroscience, neuroscience/v1, vision/illusions, python, open-science
 
 
 -  GATSBY UNIT EXTERNAL SEMINAR

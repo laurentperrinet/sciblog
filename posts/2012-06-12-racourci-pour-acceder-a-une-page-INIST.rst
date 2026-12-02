@@ -2,7 +2,7 @@
 .. slug: 2012-06-12-racourci-pour-acceder-a-une-page-INIST
 .. date: 2012-06-12 13:36:57
 .. type: text
-.. tags: int, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 - dans un journal qui nécessite un abonnement pour accéder au contenu,

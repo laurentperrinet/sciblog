@@ -2,7 +2,7 @@
 .. slug: 2012-01-18-Compiling-pyglet-on-MacOsX
 .. date: 2012-01-18 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/python, python, open-science
 
 
 -  you may get errors if trying to install pyglet using the traditional

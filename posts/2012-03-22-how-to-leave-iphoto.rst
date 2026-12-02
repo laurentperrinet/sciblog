@@ -2,7 +2,7 @@
 .. slug: 2012-03-22-how-to-leave-iphoto
 .. date: 2012-03-22 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  iphoto.app is certainly a nice tool, but it is also

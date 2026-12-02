@@ -2,7 +2,7 @@
 .. slug: 2011-01-19-inverting-colors-in-MacOsX
 .. date: 2011-01-19 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 -  during a presentation, a figure may reveal more readable if you
    invert colors and luminance: black gets white and reverse, red

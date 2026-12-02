@@ -2,7 +2,7 @@
 .. slug: 2010-03-15-securing-the-server
 .. date: 2010-03-15 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  SSH (Secure Shell) is installed on most systems (here GnuLinuxUbuntu and MacOsX) so

@@ -2,7 +2,7 @@
 .. slug: 2009-11-15-MoinMoin-howto-install-a-new-theme
 .. date: 2009-11-15 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: outreach, outreach/blog, code/shell, python, open-science
 
 
 -  locally

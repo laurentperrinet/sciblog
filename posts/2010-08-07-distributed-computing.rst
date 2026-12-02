@@ -2,7 +2,7 @@
 .. slug: 2010-08-07-distributed-computing
 .. date: 2010-08-07 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  guess you have a bunch (4000) of embarrassingly parallel tasks (one

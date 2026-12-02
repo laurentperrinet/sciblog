@@ -2,7 +2,7 @@
 .. slug: 2013-07-08-Useful-numbers
 .. date: 2013-07-08 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: math, math/probability, python, open-science
 
 
 -  adapted from

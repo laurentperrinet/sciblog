@@ -2,7 +2,7 @@
 .. slug: 2012-03-12-Doing-a-red-lined-article-file-from-two-versions-of-a-paper-in-LaTeX
 .. date: 2012-03-12 13:36:57
 .. type: text
-.. tags: latex, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  The editor of our submitted paper asked for a red-lined article file.

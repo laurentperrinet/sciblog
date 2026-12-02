@@ -2,7 +2,7 @@
 .. slug: 2014-01-01-How-Airplanes-Fly-A-Physical-Description-of-Lift
 .. date: 2014-01-01 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: math, math/probability, python, open-science
 
 
 - see `http://www.allstar.fiu.edu/aero/airflylvl3.htm <http://www.allstar.fiu.edu/aero/airflylvl3.htm>`__

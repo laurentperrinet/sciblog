@@ -2,7 +2,7 @@
 .. slug: 2012-09-30-discover-ports-on-MacOSX
 .. date: 2012-09-30 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  the network utility GUI is useful, but you may get the same results

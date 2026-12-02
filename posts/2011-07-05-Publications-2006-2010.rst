@@ -2,7 +2,7 @@
 .. slug: 2011-07-05-Publications-2006-2010
 .. date: 2011-07-05 13:36:57
 .. type: text
-.. tags: year09, year08, year10, sciblog, year07
+.. tags: outreach, outreach/cnrs, python, open-science
 
 
 articles

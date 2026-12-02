@@ -2,7 +2,7 @@
 .. slug: 2013-11-09-homebrew-cask-level-1-correcting-a-pull-request
 .. date: 2013-11-09 13:36:57
 .. type: text
-.. tags: homebrew, macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  I mistyped :doc:`my contribution <2013-11-08-homebrew-cask-level-0-contributing-a-new-cask>`,

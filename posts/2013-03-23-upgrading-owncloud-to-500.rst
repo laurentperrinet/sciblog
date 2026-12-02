@@ -2,7 +2,7 @@
 .. slug: 2013-03-23-upgrading-owncloud-to-500
 .. date: 2013-03-23 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  from

@@ -2,7 +2,7 @@
 .. slug: 2015-06-12-homebrew-cask-updating-mactex
 .. date: 2015-06-12 13:36:57
 .. type: text
-.. tags: macos, sciblog, homebrew
+.. tags: code, code/shell, shell, open-science
 
 - A new version of (MacTex)[http://www.tug.org/mactex/mactex-download.html] is out, I will try today to push that new infomation to http://caskroom.io/
 

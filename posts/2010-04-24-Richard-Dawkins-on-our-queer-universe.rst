@@ -2,7 +2,7 @@
 .. slug: 2010-04-24-Richard-Dawkins-on-our-queer-universe
 .. date: 2010-04-24 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: outreach, outreach/grand-public, python, open-science
 
 `http://www.ted.com/talks/richard\_dawkins\_on\_our\_queer\_universe.html <http://www.ted.com/talks/richard_dawkins_on_our_queer_universe.html>`__
 `http://dotsub.com/view/2e6446ef-42c7-483a-bbda-df65b1cc4c84/viewTranscript/eng <http://dotsub.com/view/2e6446ef-42c7-483a-bbda-df65b1cc4c84/viewTranscript/eng>`__

@@ -2,7 +2,7 @@
 .. slug: 2010-11-07-wma-to-MP3
 .. date: 2010-11-07 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: code, code/shell, shell, open-science
 
 .. TEASER_END
 .. warning::

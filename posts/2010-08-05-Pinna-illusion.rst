@@ -2,7 +2,7 @@
 .. slug: 2010-08-05-Pinna-illusion
 .. date: 2010-08-05 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: vision, vision/illusions, python, open-science
 
 -  from
    `http://www.scholarpedia.org/article/Pinna_illusion <http://www.scholarpedia.org/article/Pinna_illusion>`__

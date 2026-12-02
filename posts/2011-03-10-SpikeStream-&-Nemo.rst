@@ -2,7 +2,7 @@
 .. slug: 2011-03-10-SpikeStream-&-Nemo
 .. date: 2011-03-10 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: neuroscience, neuroscience/pynn, python, open-science
 
 
 -  `SpikeStream <http://spikestream.sourceforge.net/pages/download.html>`__

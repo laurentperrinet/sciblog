@@ -1,7 +1,7 @@
 .. title: Vim folding commands
 .. slug: 2014-01-15-vim-folding-commands
 .. date: 2014/01/15 11:20:10 UTC+02:00
-.. tags: vim, python, latex
+.. tags: code, code/shell, shell, open-science
 .. link:
 .. description:
 .. type: text

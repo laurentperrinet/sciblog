@@ -2,7 +2,7 @@
 .. slug: 2010-02-03-quelques-blogs-francais-de-science
 .. date: 2010-02-03 13:36:57
 .. type: text
-.. tags: sciblog
+.. tags: outreach, outreach/grand-public, python, open-science
 
 
 Wikio permet de rechercher tout blog / article de blog relié par ex aux

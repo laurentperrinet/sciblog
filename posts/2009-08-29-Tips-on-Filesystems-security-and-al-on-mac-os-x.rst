@@ -2,7 +2,7 @@
 .. slug: 2009-08-29-Tips-on-Filesystems-security-and-al-on-mac-os-x
 .. date: 2009-08-29 13:36:57
 .. type: text
-.. tags: macos, sciblog
+.. tags: code, code/shell, shell, open-science
 
 
 -  mount with AFP sharepoints from the command line (thanks to this
