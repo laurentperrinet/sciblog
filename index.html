@@ -19,7 +19,7 @@
 <meta name="keywords" content="Laurent Perrinet, computational neuroscience, predictive processing, visual perception, eye movements, saccades, visual illusions, motion clouds, spiking neural networks, neuromorphic computing, Python, deep learning, psychophysics, retina, retinotopy">
 <meta name="author" content="Laurent Perrinet">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="prefetch" href="posts/2026-12-02-experimenting-delay-differential-equations-with-jitcdde.html" type="text/html">
+<link rel="prefetch" href="posts/2026-12-10-belief-propagation.html" type="text/html">
 </head>
 <body>
 <a href="#content" class="sr-only sr-only-focusable">Skip to main content</a>
@@ -191,7 +191,30 @@ this will be exposed in the following book chapter (see also https://laurentperr
             </div>
         </div>
     <div class="postindex">
-            <article class="h-entry post-text" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title"><a href="posts/2026-12-02-experimenting-delay-differential-equations-with-jitcdde.html" class="u-url">Experimenting delay differential equations with jitCDDE</a></h1>
+            <article class="h-entry post-text" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title"><a href="posts/2026-12-10-belief-propagation.html" class="u-url">Belief Propagation</a></h1>
+                <div class="metadata">
+                    <p class="byline author vcard"><span class="byline-name fn" itemprop="author">
+                        Laurent Perrinet
+                    </span></p>
+            <p class="dateline">
+            <a href="posts/2026-12-10-belief-propagation.html" rel="bookmark">
+            <time class="published dt-published" datetime="2026-12-10T09:25:29+01:00" itemprop="datePublished" title="2026-12-10 09:25">2026-12-10 09:25</time></a>
+            </p>
+                </div>
+            </header><div class="p-summary entry-summary">
+                    <div class="cell border-box-sizing text_cell rendered">
+<div class="prompt input_prompt">
+</div>
+<div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<p>Imagine that you gathered different bits of information, and that you are struggling to take a decision. For instance, the weather looks like it will be sunny tomorrow, but the forecast depends on the current temperature and humidity. At the same time, you spotted that the grass was wet this morning. How do you combine all these pieces of information to make a decision about whether to go for a walk tomorrow? This is where some insightful machine learning comes into play.</p>
+<p>Indeed, bits of information form network of interconnected nodes, where each node represents some knowledge these are interdependant - having defined these in terms of probabilities, an elegant solution is to achieve probabilistic inference. Among different techniques, Belief Propagation (BP) is a powerful probabilistic inference algorithm that computes marginal distributions in graphical models by passing messages between nodes.  This notebook explores the fundamentals of BP, its applications in factor graphs, and practical implementations for approximate inference in complex probabilistic systems.</p>
+<p class="more"><a href="posts/2026-12-10-belief-propagation.html">Read more…</a></p>
+</div>
+</div>
+</div>
+                </div>
+            </article><article class="h-entry post-text" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title"><a href="posts/2026-12-02-experimenting-delay-differential-equations-with-jitcdde.html" class="u-url">Experimenting delay differential equations with jitCDDE</a></h1>
                 <div class="metadata">
                     <p class="byline author vcard"><span class="byline-name fn" itemprop="author">
                         Laurent Perrinet
@@ -3733,7 +3756,7 @@ year = {2016}
                 </div>
             </header><div class="p-summary entry-summary">
                     <div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=945f2874">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=95500eb9">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3742,7 +3765,7 @@ year = {2016}
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=4f358b96">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=a873077c">
 <div class="input">
 <div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
@@ -3768,7 +3791,7 @@ year = {2016}
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=93b31613">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=5eb015d2">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3816,7 +3839,7 @@ year = {2016}
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=49185950">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=6030e298">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3838,7 +3861,7 @@ year = {2016}
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=ce33708e">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=96b7b8c0">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3861,7 +3884,7 @@ year = {2016}
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=8b397133">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=246968d5">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4575,7 +4598,7 @@ As such, Motion Clouds are ideal candidates because they are generated with rand
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=46418e6f">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=fc725e02">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4621,7 +4644,7 @@ As such, Motion Clouds are ideal candidates because they are generated with rand
                 </div>
             </header><div class="p-summary entry-summary">
                     <div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=b9e4eb7e">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=72a0c871">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4631,7 +4654,7 @@ As such, Motion Clouds are ideal candidates because they are generated with rand
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=750c47d9">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=d40c0d52">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4711,7 +4734,7 @@ We are trying here to show some attempts to do the same with matplotlib or any o
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=04fbb0b9">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=c569e551">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4950,7 +4973,7 @@ $\gamma (x) = \frac {1} {\sigma_2 \sqrt{2\pi}} \cdot e^{\frac {-(2(x-m_2))^{2}} 
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=8884cf92">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=f271a4b8">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -5093,7 +5116,7 @@ pip install --user neurotools
                 </div>
             </header><div class="p-summary entry-summary">
                     <div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=26b5db05">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=0bdbfde7">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -5102,7 +5125,7 @@ pip install --user neurotools
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=97b15579">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=beafa52e">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -5111,7 +5134,7 @@ pip install --user neurotools
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=b89462bf">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=0a0ffda1">
 <div class="input">
 <div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
@@ -5122,7 +5145,7 @@ pip install --user neurotools
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=b1072f2f">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=e1e67e1a">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
