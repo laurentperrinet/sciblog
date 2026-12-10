@@ -209,9 +209,9 @@
 <p>There are two kinds of factor in this example:</p>
 <ul>
 <li>
-<strong>Unary factors</strong> $f_1(x_1)$, $f_2(x_2)$ and $f_3(x_3)$ describe preferences for the values of individual variables.</li>
+<strong>Unary factors</strong> $f_1(x_1)$, $f_2(x_2)$ and $f_3(x_3)$ describe preferences for the values of individual variables. these are function that take as input a single variable and return a non-negative number. For example, $f_1(0)$ could be larger than $f_1(1)$ if we prefer $X_1$ to be $0$.</li>
 <li>
-<strong>Pairwise factors</strong> $\psi_{1,2}(x_1, x_2)$ and $\psi_{2,3}(x_2, x_3)$ describe the compatibility of neighbouring variables' values.</li>
+<strong>Pairwise factors</strong> $\psi_{1,2}(x_1, x_2)$ and $\psi_{2,3}(x_2, x_3)$ describe the compatibility of neighbouring variables' values. Again, this is a function yet it takes as input two variables and returns a non-negative number. For example, $\psi_{1,2}(0, 0)$ could be larger than $\psi_{1,2}(0, 1)$ if we prefer $X_1$ and $X_2$ to have the same value.</li>
 </ul>
 <p>There is no direct factor between $X_1$ and $X_3$. This chain has no loops, so it is a <strong>tree</strong>. Our goal is to compute a marginal distribution for each variable. In the code, each unary factor is an array with one entry per value; each pairwise factor is a table with one row and one column per possible value.</p>
 </div>
