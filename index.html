@@ -19,7 +19,7 @@
 <meta name="keywords" content="Laurent Perrinet, computational neuroscience, predictive processing, visual perception, eye movements, saccades, visual illusions, motion clouds, spiking neural networks, neuromorphic computing, Python, deep learning, psychophysics, retina, retinotopy">
 <meta name="author" content="Laurent Perrinet">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="prefetch" href="posts/2026-12-10-belief-propagation.html" type="text/html">
+<link rel="prefetch" href="posts/2026-12-10-pale-blue-dots.html" type="text/html">
 </head>
 <body>
 <a href="#content" class="sr-only sr-only-focusable">Skip to main content</a>
@@ -191,7 +191,31 @@ this will be exposed in the following book chapter (see also https://laurentperr
             </div>
         </div>
     <div class="postindex">
-            <article class="h-entry post-text" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title"><a href="posts/2026-12-10-belief-propagation.html" class="u-url">Belief Propagation</a></h1>
+            <article class="h-entry post-text" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title"><a href="posts/2026-12-10-pale-blue-dots.html" class="u-url">Flashlight illusion</a></h1>
+                <div class="metadata">
+                    <p class="byline author vcard"><span class="byline-name fn" itemprop="author">
+                        Laurent Perrinet
+                    </span></p>
+            <p class="dateline">
+            <a href="posts/2026-12-10-pale-blue-dots.html" rel="bookmark">
+            <time class="published dt-published" datetime="2026-12-10T09:46:13+01:00" itemprop="datePublished" title="2026-12-10 09:46">2026-12-10 09:46</time></a>
+            </p>
+                </div>
+            </header><div class="p-summary entry-summary">
+                    <div class="cell border-box-sizing text_cell rendered">
+<div class="prompt input_prompt">
+</div>
+<div class="inner_cell">
+<div class="text_cell_render border-box-sizing rendered_html">
+<p>This notebook develops a controlled visual stimulus designed to investigate the perceptual asymmetry between <strong>foveal (central)</strong> and <strong>peripheral vision</strong>. The goal is to generate an image containing a spatial pattern that appears clear, segmented, and structured at the point of gaze (fixation) and around the macula but is perceived differently when viewed in the periphery. As it moves the spatial zone of clarity under the gaze as a flashlight would do in the night, we called it the <em>flashlight illusion</em>.</p>
+<p><img alt="Teaser image" src="files/2026-07-31-pale-blue-dots.svg"></p>
+<p>Work done in collaboration with <a href="https://ondesparalleles.org">Etienne Rey</a>.</p>
+<p class="more"><a href="posts/2026-12-10-pale-blue-dots.html">Read more…</a></p>
+</div>
+</div>
+</div>
+                </div>
+            </article><article class="h-entry post-text" itemscope="itemscope" itemtype="http://schema.org/Article"><header><h1 class="p-name entry-title"><a href="posts/2026-12-10-belief-propagation.html" class="u-url">Belief Propagation</a></h1>
                 <div class="metadata">
                     <p class="byline author vcard"><span class="byline-name fn" itemprop="author">
                         Laurent Perrinet
@@ -207,8 +231,8 @@ this will be exposed in the following book chapter (see also https://laurentperr
 </div>
 <div class="inner_cell">
 <div class="text_cell_render border-box-sizing rendered_html">
-<p>Imagine that you gathered different bits of information, and that you are struggling to take a decision. For instance, the weather looks like it will be sunny tomorrow, but the forecast depends on the current temperature and humidity. At the same time, you spotted that the grass was wet this morning. How do you combine all these pieces of information to make a decision about whether to go for a walk tomorrow? This is where some insightful machine learning comes into play.</p>
-<p>Indeed, bits of information form network of interconnected nodes, where each node represents some knowledge these are interdependant - having defined these in terms of probabilities, an elegant solution is to achieve probabilistic inference. Among different techniques, Belief Propagation (BP) is a powerful probabilistic inference algorithm that computes marginal distributions in graphical models by passing messages between nodes.  This notebook explores the fundamentals of BP, its applications in factor graphs, and practical implementations for approximate inference in complex probabilistic systems.</p>
+<p>Imagine deciding whether to go for a walk tomorrow. The forecast looks sunny, but it depends on the current temperature and humidity; you also noticed that the grass was wet this morning. How can we combine these pieces of information when none of them tells us the answer on its own?</p>
+<p>One approach is to represent uncertain quantities and their relationships using probabilities. Belief propagation (BP) is a way of combining information in such a model. We will introduce its vocabulary, work through a small example and then look at the notation behind it.</p>
 <p class="more"><a href="posts/2026-12-10-belief-propagation.html">Read more…</a></p>
 </div>
 </div>
@@ -3756,7 +3780,7 @@ year = {2016}
                 </div>
             </header><div class="p-summary entry-summary">
                     <div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=95500eb9">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=3d406bcd">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3765,7 +3789,7 @@ year = {2016}
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=a873077c">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=3b9d253e">
 <div class="input">
 <div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
@@ -3791,7 +3815,7 @@ year = {2016}
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=5eb015d2">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=e3d4f01c">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3839,7 +3863,7 @@ year = {2016}
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=6030e298">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=e752b236">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3861,7 +3885,7 @@ year = {2016}
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=96b7b8c0">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=7d36d463">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -3884,7 +3908,7 @@ year = {2016}
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=246968d5">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=2b6f8b44">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4598,7 +4622,7 @@ As such, Motion Clouds are ideal candidates because they are generated with rand
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=fc725e02">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=28afbe5e">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4644,7 +4668,7 @@ As such, Motion Clouds are ideal candidates because they are generated with rand
                 </div>
             </header><div class="p-summary entry-summary">
                     <div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=72a0c871">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=3fa3c581">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4654,7 +4678,7 @@ As such, Motion Clouds are ideal candidates because they are generated with rand
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=d40c0d52">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=d8bd20c7">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4734,7 +4758,7 @@ We are trying here to show some attempts to do the same with matplotlib or any o
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=c569e551">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=1d5c3cc2">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -4973,7 +4997,7 @@ $\gamma (x) = \frac {1} {\sigma_2 \sqrt{2\pi}} \cdot e^{\frac {-(2(x-m_2))^{2}} 
             </p>
                 </div>
             </header><div class="p-summary entry-summary">
-                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=f271a4b8">
+                    <div class="cell border-box-sizing text_cell rendered" id="cell-id=9beb6ce9">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -5116,7 +5140,7 @@ pip install --user neurotools
                 </div>
             </header><div class="p-summary entry-summary">
                     <div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=0bdbfde7">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=6c6f7061">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -5125,7 +5149,7 @@ pip install --user neurotools
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=beafa52e">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=509238b3">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
@@ -5134,7 +5158,7 @@ pip install --user neurotools
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing code_cell rendered" id="cell-id=0a0ffda1">
+<div class="cell border-box-sizing code_cell rendered" id="cell-id=5df0cbdf">
 <div class="input">
 <div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
@@ -5145,7 +5169,7 @@ pip install --user neurotools
 </div>
 </div>
 </div>
-<div class="cell border-box-sizing text_cell rendered" id="cell-id=e1e67e1a">
+<div class="cell border-box-sizing text_cell rendered" id="cell-id=4113b028">
 <div class="prompt input_prompt">
 </div>
 <div class="inner_cell">
