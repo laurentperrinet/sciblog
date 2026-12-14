@@ -44,11 +44,11 @@ And on colour?
 
 12
 00:00:33,000 --> 00:00:37,000
-Shift the green towards orange, and it weakens too.
+Shift the hue towards orange, and it weakens too.
 
 13
 00:00:39,000 --> 00:00:42,000
-Back to the right green, the illusion returns:
+Back to the right colour, the illusion returns:
 
 14
 00:00:42,000 --> 00:00:45,000
