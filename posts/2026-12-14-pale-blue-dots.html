@@ -131,7 +131,7 @@
 <p><img alt="Teaser image" src="../files/2026-12-14-pale-blue-dots/2026-12-14-pale-blue-dots.svg"></p>
 <h2 id="The-flashlight-illusion:-blue-dots-on-a-broad-background">The flashlight illusion: blue dots on a broad background<a class="anchor-link" href="2026-12-14-pale-blue-dots.html#The-flashlight-illusion:-blue-dots-on-a-broad-background">¶</a>
 </h2>
-<p>The stimulus is a hexagonal lattice of small dots on a broad background. The background is a band of wavelengths, a Gaussian spectrum of mean $\mu_b$ and width $\sigma_b$. Each dot is almost monochromatic: its mean wavelength is offset from the background by $\mu_{\Delta c}$, so that $\mu_c=\mu_b+\mu_{\Delta c}$, and its width is $\sigma_d$. The background and the dots have the same CIE luminance $Y$, so that only their hues differ. There is no surround: the dots are drawn on the background alone.</p>
+<p>The stimulus is a hexagonal lattice of small dots on a broad background. The background is a band of wavelengths, a Gaussian spectrum of mean $\mu_b$ and width $\sigma_b$. Each dot is almost monochromatic: its mean wavelength is offset from the background by $\mu_{\Delta c}$, so that $\mu_c=\mu_b+\mu_{\Delta c}$, and its width is $\sigma_d$. The background and the dots have the same CIE luminance $Y$, so that only their hues differ.</p>
 <p>The post goes in four steps: the colours of the background and of the dot, the lattice and the baseline stimulus, the video of the contest, and the sound with the voice-over. The table gives the variables of the stimulus, with the values of the <code>Stimulus</code> dataclass below.</p>
 <table>
 <thead><tr>
@@ -215,7 +215,7 @@
 </div>
 <div class="cell border-box-sizing code_cell rendered" id="cell-id=1312a4e1">
 <div class="input">
-<div class="prompt input_prompt">In [ ]:</div>
+<div class="prompt input_prompt">In [1]:</div>
 <div class="inner_cell">
 <div class="input_area">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span><span class="w"> </span><span class="nn">os</span>
@@ -244,6 +244,17 @@
 </div>
 </div>
 </div>
+<div class="output_wrapper">
+<div class="output">
+<div class="output_area">
+<div class="prompt"></div>
+<div class="output_subarea output_stream output_stdout output_text">
+<pre>SAVEPATH='../files/2026-12-14-pale-blue-dots/2026-12-14-pale-blue-dots', DEBUG=1.0, QUICK=False
+</pre>
+</div>
+</div>
+</div>
+</div>
 </div>
 <div class="cell border-box-sizing text_cell rendered" id="cell-id=f39006af">
 <div class="prompt input_prompt">
@@ -258,7 +269,7 @@
 </div>
 <div class="cell border-box-sizing code_cell rendered" id="cell-id=aea3d01e">
 <div class="input">
-<div class="prompt input_prompt">In [ ]:</div>
+<div class="prompt input_prompt">In [2]:</div>
 <div class="inner_cell">
 <div class="input_area">
 <div class="highlight hl-ipython3"><pre><span></span><span class="kn">from</span><span class="w"> </span><span class="nn">math</span><span class="w"> </span><span class="kn">import</span> <span class="n">pi</span>
@@ -290,9 +301,8 @@
 <span class="n">Y_SCALE</span> <span class="o">=</span> <span class="mi">1</span> <span class="o">/</span> <span class="n">np</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">CMF</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">DLAM</span><span class="p">)</span>          <span class="c1"># an equal-energy spectrum of height 1 has Y = 1</span>
 
 <span class="c1"># The spectra are Gaussians over the whole range where they have weight: a wide grid keeps their tails, so that the</span>
-<span class="c1"># statistics of the wavelength are not truncated (for sigma_b = 90 nm around 575 nm, a range from 250 nm would cut the</span>
-<span class="c1"># background at 3.6 sigma, which loses 0.1 % of the variance; from 100 nm, the cut is at 4.7 sigma). The</span>
-<span class="c1"># sensitivities of the CIE table are zero outside 380 to 780 nm, which is what left=0 and right=0 give.</span>
+<span class="c1"># statistics of the wavelength are not truncated: from 100 to 1100 nm, the background (590 nm, 60 nm) is cut at more</span>
+<span class="c1"># than 8 sigma. The sensitivities of the CIE table are zero outside 380 to 780 nm, which is what left=0 and right=0 give.</span>
 <span class="n">SPECTRUM_RANGE</span> <span class="o">=</span> <span class="p">(</span><span class="mf">100.</span><span class="p">,</span> <span class="mf">1100.</span><span class="p">)</span>                <span class="c1"># nm, range of the spectra (in the CIE table: 380 to 780 nm)</span>
 <span class="n">LAM_FINE</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">arange</span><span class="p">(</span><span class="n">SPECTRUM_RANGE</span><span class="p">[</span><span class="mi">0</span><span class="p">],</span> <span class="n">SPECTRUM_RANGE</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">+</span> <span class="mf">1e-9</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">)</span>     <span class="c1"># 0.1 nm grid for the spectra (nm)</span>
 <span class="n">DLAM_FINE</span> <span class="o">=</span> <span class="n">LAM_FINE</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">-</span> <span class="n">LAM_FINE</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span>
@@ -419,7 +429,7 @@
 
 <span class="nd">@dataclass</span><span class="p">(</span><span class="n">frozen</span><span class="o">=</span><span class="kc">True</span><span class="p">)</span>
 <span class="k">class</span><span class="w"> </span><span class="nc">Stimulus</span><span class="p">:</span>
-<span class="w">    </span><span class="sd">"""A stimulus: a lattice of dots on a broad-band background, with no surround.</span>
+<span class="w">    </span><span class="sd">"""A stimulus: a lattice of dots on a broad-band background.</span>
 
 <span class="sd">    Attributes (SI units, dimensionless where stated):</span>
 <span class="sd">        mu_b, sigma_b: mean wavelength and spectral standard deviation of the background (nm).</span>
@@ -479,7 +489,7 @@
 </div>
 <div class="cell border-box-sizing code_cell rendered" id="cell-id=4f908e0d">
 <div class="input">
-<div class="prompt input_prompt">In [ ]:</div>
+<div class="prompt input_prompt">In [3]:</div>
 <div class="inner_cell">
 <div class="input_area">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># ---- Rendering</span>
@@ -654,7 +664,7 @@
 </div>
 <div class="cell border-box-sizing code_cell rendered" id="cell-id=8e8db837">
 <div class="input">
-<div class="prompt input_prompt">In [ ]:</div>
+<div class="prompt input_prompt">In [4]:</div>
 <div class="inner_cell">
 <div class="input_area">
 <div class="highlight hl-ipython3"><pre><span></span><span class="n">BASELINE</span> <span class="o">=</span> <span class="n">Stimulus</span><span class="p">()</span>
@@ -696,6 +706,33 @@
 <span class="n">export</span><span class="p">(</span><span class="n">SAVEPATH</span><span class="p">,</span> <span class="n">BASELINE</span><span class="p">)</span>
 <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">SAVEPATH</span><span class="si">}</span><span class="s1">.svg'</span><span class="p">)</span>
 </pre></div>
+</div>
+</div>
+</div>
+<div class="output_wrapper">
+<div class="output">
+<div class="output_area">
+<div class="prompt"></div>
+<div class="output_subarea output_stream output_stdout output_text">
+<pre>background #a88500  chroma kept 1.00  channels at zero 1
+dot        #5c80ff  chroma kept 0.22  channels at zero 0
+dot at 470 nm, background at 590 nm
+admissible: True
+</pre>
+</div>
+</div>
+<div class="output_area">
+<div class="prompt"></div>
+<div class="output_png output_subarea">
+<img alt="No description has been provided for this image" src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAB4AAAARqCAIAAAAm9//oAAAABmJLR0QA/wD/AP+gvaeTAAAgAElEQVR4nOzdf7zVc77o8c/aa9ulH3uXkhSVdPqhMhhjbDOXYYwjYXQ4SBMOI1OuMTUPt1E4Ok0cnEHujMgZMxyhMc2YQ9zDgzNIuvE4LiWhkIp+qSTSrr3X/eN7zj57dnvv9uDdmp3n86/Wd6313e/P+n7XP6++j+/KFQqFBAAAAAAAX7SSYg8AAAAAAMDuSYAGAAAAACCEAA0AAAAAQAgBGgAAAACAEAI0AAAAAAAhBGgAAAAAAEII0AAAAAAAhBCgAQAAAAAIUdrYE/PmzausrJwzZ843vvGNz/MH3nzzzb59+z766KNDhgz5PPuJUFJS8k//9E/jxo2ru/Hf//3fH3nkkbpbxo0b171795RSdXX1L37xi2effbZ9+/Ynnnji6aefns/ns9c899xzv/nNbzZu3HjMMcecd955tdt3vQYXVddzzz1XUVExaNCgJnby1ltvXXDBBePHjx8yZMjs2bOfeuqpei9o06bN5MmT01/SwlNK7777bs+ePX/961+fd955RRwj8wWe+U0fsuYcghkzZjz55JMrVqzo16/f2LFje/fu3fR2AAAAAPhCNBqgC4XCF/IHsv18UXvbBR566KFbb7217pYRI0ZkAXrEiBEzZ85s06ZNSUnJr371q8mTJ1955ZUppUcffXTo0KHt2rUrLy+/5557XnnllVtuuaU40zfD+eef/7Wvfe2+++5r7AXV1dUjR46cO3fuueeem1J65plnbrrppnqv2WuvvSZPntyyFr6LfYFnfhOHrDmH4Nprr504cWJ5eXl5efkTTzxx9913v/LKK7169Wps++cfGAAAAAAybsFR39KlS7/73e9urOOQQw5JKb344oszZ8485ZRT3n777eXLl59++umTJk16/fXXt27detlll/Xp02flypUrVqw499xzp06d+uKLLxZ7HZ/dddddN3fu3NqHEyZMeKeOxx57LJ/Pjx07dvdbeIvTnEOwbdu2yZMnf/3rX1+9evWyZct+9rOfffTRRzfddFNj24u1FgAAAAB2SzsJ0HPmzKmsrGzXrt2hhx760EMPZRuXLl16ySWX9OvXr0ePHsOHD3/sscey7atXrz7zzDM7derUo0eP0aNHv/HGG/X2tnnz5rPPPvvb3/728uXL165de/755//VX/3VCSeccP/995922mm1+6msrLz33nvPO++8gw46KKW0bt26733ve127dm3fvv2xxx77wgsvpJRWrFhRWVlZ+5bly5dXVlY+9dRTq1evrqysfPDBB//2b/+2W7dugwcPvu2222oHWLNmzciRI/v27Xv00UffddddDS556dKlBx10UEUdJSUlKaU//vGPKaXLL7+8S5cuHTp0+OEPf7h9+/Y5c+bMnz9/yZIl2ZWkuVzuxz/+cUpp1qxZdffZxFTZU3feeefw4cO7des2dOjQF154YfLkyf369evVq9fYsWNramqaPkaNLarBz23o0KErVqx4/PHHTz311Ab39sILL0yaNOmCCy6o3VJRUdHzv3Tv3v2qq66qrKycMGFCcxbexNo//8IbO9+WLFly+umnd+nSZdCgQdOnT699fXPOq+ZP1di3oEF1z/yUUlVV1YQJEwYNGrT//vufccYZr732WkrptddeO+644+65555TTz21U6dOhx9+eLbPJg5Zcw7BggULPv3007Fjx7Zu3bqkpOSSSy5p167df/zHfzS2venPHAAAAAD+PIVGZNfAlpSUDB069KqrrurcuXNKac6cOYVCYfDgwV27dr366qunTZt28MEH5/P5VatWVVVV9e/fv6Ki4rrrrps4cWKnTp369etXKBRef/31lNLs2bM3bNhQWVlZXl7+zDPPZC/u2LHj+PHjzz777NLS0pTSbbfdlv3plFKbNm322muvyy67bNu2bQcddNBee+11yy23TJ8+ffDgwa1bt3799dez3f7617/O3rJ48eKU0syZM5ctW5ZSyufzp5xyyrXXXtu1a9eU0oIFCwqFQlVVVb9+/fL5/PDhw88///yysrKU0s9+9rO6q66urm7VqtVZZ501cuTIIUOGjB8/fvXq1dlTV111VUrp7bffzh5mqe5HP/pRljjfeeedbPuWLVtKSkqGDRtWd7dNTJU9VVJScuKJJ44bN65du3ZlZWX77LPP5Zdfftppp6WU7r333saOUROLauxzu/POOzt37nzYYYf98pe/3HFvH3/8cRaylyxZklLa8TWTJ0/O5/PZ5M1ZeBNr//wL3/F8y/aZUjrhhBP+4R/+Ibuj8aJFi7K3NOe8av5UDX4L6k7Y4JmfPXXyySeXlZWNGDHilltuGThwYHl5+eLFi7NvXC6XGzVq1NSpUw855JBcLjd//vwmDllzDsGbb745derUNWvWZA8XLFiQUvqbv/mbxrY38ZkDAAAAwJ9rJwF6/Pjx2cMVK1aklM4888ytW7cOHTr097//fbb9/vvvz8L03XffXTfP3XbbbRUVFUuWLKktxYceeminTp1eeOGFQqGQvfihhx7KXnzDDTfUC9ADBw7csmVLoVC45557UkozZszInlq1alVJScn3v//9pgN0bUfLLmu95557av/o7bffnj2V3ei5XoB+9913U0qtW7c+9dRTKysrU0qdO3detmxZoVD4/e9/n1K64oorqqqqtm3b9v3vfz+lNGzYsOyy02zaTK9evb7xjW/U3W0TU2VPnXHGGdlTF154YUrpvvvuKxQKmzZtKisrGzduXBPHr7FFNfa5FQqFPn36DB8+vMG9XXzxxR07dnz33XfffvvtHQP0ypUrW7Vqdemll2YPm7PwJtb+hSy83vn2zDPPNPY5F5p3XjVzqsa+BXUnbPDMLxQK2aX0f//3f1/7p/P5/Lhx47Jv3MiRI7Pt77//ftu2bc8+++xC44esmYeg1vz587P/rpg7d25ztgMAAADA57STW3AMHTo0+0f37t0HDRr05ptvlpWV/e53v9u6desPfvCDIUOGXHzxxdll1C+//HJK6fjjj89eP3r06I0bNx544IHZwzFjxrz00kvf+ta3Dj/88JTSK6+8ksvlTjjhhHp/pdY555zTunXrlNJLL71Ud7f77LNPv379Fi1a1PTY3/72t7N/ZAOsXbs2pTR//vy6f+ukk07a8Y2lpaVXX331008//Yc//GHu3LkzZsxYt27dlClTUkrf/e53hw4det1113Xv3r1bt24PPvhg69ate/fu/emnn6aUtm3bVncn++yzTzOnyhx99NG1C0wpnXLKKSml9u3bt2nTZtOmTU2stLFFfYbP7ZFHHrnjjjv++Z//ef/992/wBTfeeGNJSck111yTPWz+wlPja//MC2/wfOvZs2dK6Zhjjsk2Zg/rfs7NPK92OlVj34Id56x35qf/OmQLFiwYPXr06NGjr7nmmrZt22Z34Ugp1X4punbtevDBB2cVuzHNPwRr164dNWpUZWXl9u3bn3jiiew/V5rYDgAAAABfiJ0E6Orq6tp/l5WV5fP5qqqqvn37XnTRRWvXrj3iiCPGjRuXPbt+/fp8Pt+hQ4cG97PvvvuOGDFi1qxZ2Y2kP/zww9atW++xxx7Zs3vvvXe91++1117ZPzZs2LDnnnvWPkwpVVVVZTdlrmvNmjV1H7Zt2zb7Ry6Xq924cePGsrKy2r9VUVFR99naOSdNmnTEEUdkD88888yOHTtmcTCXyz388MOzZs0aNWrUT37yk6eeemrr1q3ZfRhSStk9KzJr1679yle+suOH0OBUmfLy8tp/53K5du3a7fj2BjW2qGZ+bnXdfvvtZWVlN9xww5FHHjls2LCU0pQpU/76r/+6dlHTp08/66yzavfZ/IWnxtf+mRfexPlWUVHR4N9KzT6vdjpVY9+CHdU781NKGzduTCm1atWq9jXnnHNObQqv+13YsmVLdk+VxjTzEMyZM2fw4MEzZ868/vrrX3311WOPPbbp7QAAAADwRdlJgK79UbIPP/zw5Zdf7t+//6xZs5YtW/bLX/5y1qxZkyZN2nfffbMX9OnTp7q6+vnnn88e3nXXXb169XrnnXeyhzfffPMdd9zRq1ev0aNHr1+/vnfv3lu2bJk3b172bHbnhAb16dNny5YttbtdvXr10qVL+/fvn4W52otks+thd1T3otQ+ffpUVVVlNzpIKT355JM7XrI6bdq0o446qvZK2Pfee6/2utp58+aNHDmyX79+P/3pT8eNG/faa68VCoWDDz44u7I1u9tDSmn+/PkffvjhIYcc0uhn2silsp9NY4tq7HNrYlcjRoyYMGHCkCFDhgwZctxxx6WUBg8eXBtGZ82a9cknn1x00UW1r/8MC09f3NobPN+yG8U08+1/7udTV2Pfgh3VO/OzP51SGjp06LRp06ZNm/bzn/+8vLy8W7du2euzezGnlNasWfPyyy8PGDCgiTGacwg2bdo0bNiwioqKRYsW/fjHP64N341tBwAAAIAvUGnTT0+aNKlXr14DBgy44YYbqqurx4wZ8/HHH6eUFixYUFlZOXfu3CuvvDKl9P77748cOXLKlCk//OEPJ0+eXFNTc/XVV5eXl/fq1euNN95IKeXz+bZt206bNm3IkCGXXnrppEmTJk2adOmll1555ZVVVVWXXXZZYwOcc845kydPvuqqq6ZPn96qVavx48fncrkxY8b07NmzoqLi1ltv3W+//aqrq6+++uqdLnXkyJH/+I//mO1qyZIltbeSqOvAAw98/vnnv/e97/3Lv/zL0qVLb7jhhkKhkFXXfv36/e53v3vvvfcefPDB2bNnT5gwYdiwYYceemh1dXXv3r2vvPLK/fffv1OnTqNGjerWrds3v/nNnc7zZ7nwwgs//vjjBx54oJmLauxzSym1bdt20aJFCxcuHDRoUN1dDR8+vPbfK1euvOmmm0499dQLLrgg2/L444936tSp7i0avvOd7+yChTe29nPPPXfH822//fZr5j6b+HyaI7tOecdvQaFQqHfZdb0zf8aMGaeddtr48eN/+tOf7rHHHj179rzlllseeOCBRx55JHv9lClTsl9HnDRpUjZnavyQNXEIxowZs379+gceeODZZ59dt27dsGHDHn300do3Zr27we073g8HAAAAAD67xm4OnV0cetZZZ2XXGu+xxx6/+MUvsqfOOOOMfD6fUurQocP06dOzWwavWLHi4Ycf7tixY0qprKzspJNOWrBgQaFQyAL0o48+mr03q5yPPPLIww8/fMABB2Q7GTt2bKrzi4Kpzq/qFQqF3/72t7W3RNhzzz1rX3b77beXlpamlLp06XL55ZenlH7zm99kvyJ49913Z6/ZsGFDSummm27KHj7wwANt2rTJdjVy5MjOnTvXPlXr5ptvrr11ddu2be+8887ap6ZMmZItPJfLHXXUUR988EG2/Y033ujRo0f2lq5du86fP7/ePpuYqt5TEydOLCkpqX1jx44dL7rookKhMGDAgG7dujV4pBpbVGOf24033tiqVauuXbs2uLfMypUrU0p33XVX9rCmpqZDhw4nn3xyvZftdOFNrL2ZC29i7Tueb/X2uW7durpHvznnVfOnauxbUPfDafDMLxQKzz77bO2Ntjt27HjrrbcW/utnP48//vjas/rGG2/M3tvEIWvsEBx22GHZh/aTn/xkx2/9Mccc09j2Hf8EAAAAAHxmucLObomwefPmxYsXH3TQQbWVM6W0atWqNWvWDBo0qKSkpKqqavny5b17987lctu3b1+8eHGPHj3q3kV3R+vXr3/77bcHDhy4devWioqKhQsXDh48+MUXX/zqV7/a4Os/+eSThQsX5vP5gQMHZj8il9myZctbb73Vv3//LAU2x0cfffTyyy8fcMAB3bt3b+Jlr776aqFQ6Nu3b72b8K5atWrx4sV9+/atvWdCplAoLFq0qLq6evDgwTveevjzW7x48cUXX/z00083+Gxji2rsc/vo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6Kn1j881BrgWAjQAAAAAO8vGOPOam7OzLAGukQANAAAAwM7y1umzlx5vnv755umpucYA12LjAz879wQAAAAAuMThxVfW08Yr453TGLdOj967/PCB8e25RwHbMT30ybknAAAAAACwF3mCAwAAAACAhAANAAAAAEBCgAYAAAAAICFAAwAAAACQEKABAAAAAEgI0AAAAAAAJARoAAAAAAASAjQAAAAAAAkBGgAAAACAhAANAAAAAEBCgAYAAAAAICFAAwAAAACQEKABAAAAAEgI0AAAAAAAJARoAAAAAAASAjQAAAAAAAkBGgAAAACAhAANAAAAAEBCgAYAAAAAICFAAwAAAACQEKABAAAAAEgI0AAAAAAAJARoAAAAAAASAjQAAAAAAAkBGgAAAACAhAANAAAAAEBCgAYAAAAAICFAAwAAAACQEKABAAAAAEgI0AAAAAAAJARoAAAAAAASAjQAAAAAAAkBGgAAAACAhAANAAAAAEBCgAYAAAAAICFAAwAAAACQEKABAAAAAEgI0AAAAAAAJARoAAAAAAASAjQAAAAAAAkBGgAAAACAhAANAAAAAEBCgAYAAAAAICFAAwAAAACQEKABAAAAAEgI0AAAAAAAJARoAAAAAAASAjQAAAAAAAkBGgAAAACAhAANAAAAAEBCgAYAAAAAICFAAwAAAACQEKABAAAAAEgI0AAAAAAAJARoAAAAAAAS/wMLNENPMSjBbwAAAABJRU5ErkJggg==" width="1920">
+</div>
+</div>
+<div class="output_area">
+<div class="prompt"></div>
+<div class="output_subarea output_stream output_stdout output_text">
+<pre>../files/2026-12-14-pale-blue-dots/2026-12-14-pale-blue-dots.svg
+</pre>
+</div>
 </div>
 </div>
 </div>
@@ -814,8 +851,8 @@
 <tbody>
 <tr>
 <td>0–5</td>
-<td>flat background and title; from 0 to 5 s, a thin deep-blue ring, the fixation point, which starts just outside the image, enclosing it, and converges to the centre, where it vanishes at 5 s, when the discs are complete; the title fades from 3 to 5 s</td>
-<td>soft chord, fading in over 4 s, which thickens with the discs</td>
+<td>flat background and title; from 0 to 5 s, a thin navy ring, the fixation point, which starts just outside the image, enclosing it, and converges to the centre, where it vanishes at 5 s, when the dots are complete; the title fades from 3 to 5 s</td>
+<td>soft chord, fading in over 4 s, which thickens with the dots</td>
 </tr>
 <tr>
 <td>5–25</td>
@@ -839,13 +876,13 @@
 </tr>
 </tbody>
 </table>
-<p>Outputs, in the folder <code>files/2026-12-14-pale-blue-dots/</code>: <code>…_video.mp4</code> (without subtitles: only the title card is shown) and <code>…_video_subtitled.mp4</code> (with the subtitles of the SRT file, to read along), and <code>…_audiovideo.mp4</code>, the subtitled video with the recorded voice-over on top of the music. The two first keep the music alone. For a short, <code>…_audiovideo_portrait.mp4</code> is the same audio with the video without subtitles, at 9:16 (1080 × 1920 px): the canvas is taller, with the same width and the same number of points in the frame (17), spaced more widely, so the dots keep their size relative to the width, the lattice fills the taller frame, and the heart stays in the upper right.</p>
+<p>Outputs, in the folder <code>files/2026-12-14-pale-blue-dots/</code>: <code>…_video.mp4</code> (without subtitles: only the title card is shown) and <code>…_video_subtitled.mp4</code> (with the subtitles of the SRT file, to read along), and <code>…_audiovideo.mp4</code>, the subtitled video with the recorded voice-over on top of the music. The two first keep the music alone.</p>
 </div>
 </div>
 </div>
 <div class="cell border-box-sizing code_cell rendered" id="cell-id=a1b2c310">
 <div class="input">
-<div class="prompt input_prompt">In [ ]:</div>
+<div class="prompt input_prompt">In [5]:</div>
 <div class="inner_cell">
 <div class="input_area">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Video settings, at their nominal values: 1920 x 1080 pixels, 30 frames per second.</span>
@@ -859,7 +896,7 @@
 <span class="n">ZOOM_MAX</span> <span class="o">=</span> <span class="mf">3.</span>                                  <span class="c1"># largest zoom (dimensionless)</span>
 <span class="n">ODD_TARGET</span> <span class="o">=</span> <span class="p">(</span><span class="mf">0.95</span><span class="p">,</span> <span class="mf">0.18</span><span class="p">)</span>                      <span class="c1"># fractions of the width and of the height: the far upper right periphery</span>
 <span class="n">ODD_SITE</span> <span class="o">=</span> <span class="n">nearest_site</span><span class="p">(</span><span class="n">BASELINE</span><span class="p">,</span> <span class="o">*</span><span class="n">ODD_TARGET</span><span class="p">)</span>   <span class="c1"># indices (i, j) of the lattice site of the heart</span>
-<span class="n">FIXATION</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">t_on</span><span class="o">=</span><span class="mf">0.</span><span class="p">,</span> <span class="n">t_off</span><span class="o">=</span><span class="mf">5.</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">rgb</span><span class="o">=</span><span class="p">(</span><span class="mf">0.04</span><span class="p">,</span> <span class="mf">0.10</span><span class="p">,</span> <span class="mf">0.40</span><span class="p">),</span> <span class="n">width</span><span class="o">=</span><span class="mf">6.</span><span class="p">,</span> <span class="n">cover</span><span class="o">=</span><span class="mf">1.02</span><span class="p">)</span>   <span class="c1"># s, s, opacity, colour (sRGB), line width (px): a navy ring, opaque for contrast on the olive background (ratio 4 at t=0; 1.8 with the former blue at 60 % opacity) at the centre, starting just outside the image, its radius being cover times half the diagonal of the canvas, at t_on and converging to the centre at t_off, when the discs are complete</span>
+<span class="n">FIXATION</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">t_on</span><span class="o">=</span><span class="mf">0.</span><span class="p">,</span> <span class="n">t_off</span><span class="o">=</span><span class="mf">5.</span><span class="p">,</span> <span class="n">alpha</span><span class="o">=</span><span class="mf">1.0</span><span class="p">,</span> <span class="n">rgb</span><span class="o">=</span><span class="p">(</span><span class="mf">0.04</span><span class="p">,</span> <span class="mf">0.10</span><span class="p">,</span> <span class="mf">0.40</span><span class="p">),</span> <span class="n">width</span><span class="o">=</span><span class="mf">6.</span><span class="p">,</span> <span class="n">cover</span><span class="o">=</span><span class="mf">1.02</span><span class="p">)</span>   <span class="c1"># s, s, opacity, colour (sRGB), line width (px): a navy ring, opaque for contrast on the background; it starts just outside the image (cover times half the diagonal of the canvas) at t_on, and converges to the centre at t_off</span>
 <span class="n">SAMPLE_RATE</span> <span class="o">=</span> <span class="mi">48000</span>                            <span class="c1"># Hz, soundtrack</span>
 <span class="n">MUSIC_PEAK_DB</span> <span class="o">=</span> <span class="o">-</span><span class="mf">16.</span>                           <span class="c1"># dBFS, peak level of the music</span>
 <span class="n">AUDIO_DIR</span> <span class="o">=</span> <span class="n">FOLDER</span>                             <span class="c1"># optional inputs: soundtrack.* (replaces the synthesised music) and the recorded voice-over, …_audio.*</span>
@@ -867,13 +904,6 @@
 <span class="n">RES_SCALE</span> <span class="o">=</span> <span class="mf">0.25</span> <span class="k">if</span> <span class="n">QUICK</span> <span class="k">else</span> <span class="mf">1.</span>              <span class="c1"># frame size, relative to the nominal one</span>
 <span class="n">W</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">*</span> <span class="nb">round</span><span class="p">(</span><span class="n">VIDEO</span><span class="p">[</span><span class="s1">'width'</span><span class="p">]</span> <span class="o">*</span> <span class="n">RES_SCALE</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span>  <span class="c1"># even sizes, required by yuv420p</span>
 <span class="n">H</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">*</span> <span class="nb">round</span><span class="p">(</span><span class="n">VIDEO</span><span class="p">[</span><span class="s1">'height'</span><span class="p">]</span> <span class="o">*</span> <span class="n">RES_SCALE</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span>
-<span class="n">PORTRAIT_W</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">*</span> <span class="nb">round</span><span class="p">(</span><span class="mi">1080</span> <span class="o">*</span> <span class="n">RES_SCALE</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span>      <span class="c1"># 9:16 for a short: 1080 x 1920 px at nominal size</span>
-<span class="n">PORTRAIT_H</span> <span class="o">=</span> <span class="mi">2</span> <span class="o">*</span> <span class="nb">round</span><span class="p">(</span><span class="mi">1920</span> <span class="o">*</span> <span class="n">RES_SCALE</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span>
-<span class="n">PORTRAIT_CANVAS_H</span> <span class="o">=</span> <span class="n">N_width</span> <span class="o">*</span> <span class="n">PORTRAIT_H</span> <span class="o">/</span> <span class="n">PORTRAIT_W</span>   <span class="c1"># canvas units: the same width, taller (about 3413 for 9:16)</span>
-<span class="n">PORTRAIT_N_POINTS</span> <span class="o">=</span> <span class="mf">17.7</span>   <span class="c1"># points of the portrait lattice: 17.7 gives 17 sites inside the frame, as the landscape (18 would give 19)</span>
-<span class="n">PORTRAIT_SITES</span> <span class="o">=</span> <span class="p">[</span><span class="n">q</span> <span class="k">for</span> <span class="n">q</span> <span class="ow">in</span> <span class="n">lattice_sites</span><span class="p">(</span><span class="n">replace</span><span class="p">(</span><span class="n">VIDEO_STIMULUS</span><span class="p">,</span> <span class="n">N_points</span><span class="o">=</span><span class="n">PORTRAIT_N_POINTS</span><span class="p">),</span> <span class="n">PORTRAIT_CANVAS_H</span><span class="p">,</span> <span class="n">N_width</span><span class="p">)</span>
-                 <span class="k">if</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">q</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">N_width</span> <span class="ow">and</span> <span class="mi">0</span> <span class="o">&lt;=</span> <span class="n">q</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span> <span class="o">&lt;=</span> <span class="n">PORTRAIT_CANVAS_H</span><span class="p">]</span>   <span class="c1"># the sites inside the taller frame only</span>
-<span class="n">PORTRAIT_ODD_SITE</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="nb">zip</span><span class="p">((</span><span class="s1">'i'</span><span class="p">,</span> <span class="s1">'j'</span><span class="p">),</span> <span class="nb">min</span><span class="p">(</span><span class="n">PORTRAIT_SITES</span><span class="p">,</span> <span class="n">key</span><span class="o">=</span><span class="k">lambda</span> <span class="n">q</span><span class="p">:</span> <span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">2</span><span class="p">]</span> <span class="o">-</span> <span class="n">ODD_TARGET</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span> <span class="o">*</span> <span class="n">N_width</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span> <span class="o">+</span> <span class="p">(</span><span class="n">q</span><span class="p">[</span><span class="mi">3</span><span class="p">]</span> <span class="o">-</span> <span class="n">ODD_TARGET</span><span class="p">[</span><span class="mi">1</span><span class="p">]</span> <span class="o">*</span> <span class="n">PORTRAIT_CANVAS_H</span><span class="p">)</span> <span class="o">**</span> <span class="mi">2</span><span class="p">)[:</span><span class="mi">2</span><span class="p">]))</span>   <span class="c1"># the site nearest the same target, inside the frame</span>
 <span class="n">FPS</span> <span class="o">=</span> <span class="mi">10</span> <span class="k">if</span> <span class="n">QUICK</span> <span class="k">else</span> <span class="n">VIDEO</span><span class="p">[</span><span class="s1">'fps'</span><span class="p">]</span>
 <span class="n">SUFFIX</span> <span class="o">=</span> <span class="s1">'_debug'</span> <span class="k">if</span> <span class="n">QUICK</span> <span class="k">else</span> <span class="s1">''</span>
 
@@ -960,10 +990,28 @@
 </div>
 </div>
 </div>
+<div class="output_wrapper">
+<div class="output">
+<div class="output_area">
+<div class="prompt"></div>
+<div class="output_subarea output_stream output_stderr output_text">
+<pre>/Users/laurent/.matplotlib is not a writable directory
+</pre>
+</div>
+</div>
+<div class="output_area">
+<div class="prompt"></div>
+<div class="output_subarea output_stream output_stderr output_text">
+<pre>Matplotlib created a temporary cache directory at /tmp/claude-501/matplotlib-lpc2mny3 because there was an issue with the default path (/Users/laurent/.matplotlib); it is highly recommended to set the MPLCONFIGDIR environment variable to a writable directory, in particular to speed up the import of Matplotlib and to better support multiprocessing.
+</pre>
+</div>
+</div>
+</div>
+</div>
 </div>
 <div class="cell border-box-sizing code_cell rendered" id="cell-id=a1b2c311">
 <div class="input">
-<div class="prompt input_prompt">In [ ]:</div>
+<div class="prompt input_prompt">In [6]:</div>
 <div class="inner_cell">
 <div class="input_area">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># The narration is the SubRip file of the folder. The notebook reads it and writes it on the subtitled</span>
@@ -1034,7 +1082,7 @@
 
 
 <span class="k">def</span><span class="w"> </span><span class="nf">draw_title</span><span class="p">(</span><span class="n">cr</span><span class="p">,</span> <span class="n">W</span><span class="p">,</span> <span class="n">H</span><span class="p">,</span> <span class="n">alpha</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">"""Title card, over the flat background, before the discs grow. Sizes are fractions of W."""</span>
+<span class="w">    </span><span class="sd">"""Title card, over the flat background, before the dots grow. Sizes are fractions of W."""</span>
     <span class="n">cr</span><span class="o">.</span><span class="n">set_source_rgba</span><span class="p">(</span><span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="mi">1</span><span class="p">,</span> <span class="n">alpha</span><span class="p">)</span>
     <span class="n">y</span> <span class="o">=</span> <span class="mf">0.40</span> <span class="o">*</span> <span class="n">H</span>
     <span class="k">for</span> <span class="n">weight</span><span class="p">,</span> <span class="n">size</span><span class="p">,</span> <span class="n">text</span> <span class="ow">in</span> <span class="n">TITLE_LINES</span><span class="p">:</span>
@@ -1068,12 +1116,10 @@
     <span class="k">return</span> <span class="n">r_start</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="nb">float</span><span class="p">(</span><span class="n">ramp</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">FIXATION</span><span class="p">[</span><span class="s1">'t_on'</span><span class="p">],</span> <span class="n">FIXATION</span><span class="p">[</span><span class="s1">'t_off'</span><span class="p">])))</span>
 
 
-<span class="k">def</span><span class="w"> </span><span class="nf">render_frame</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">W</span><span class="p">,</span> <span class="n">H</span><span class="p">,</span> <span class="n">subtitled</span><span class="p">,</span> <span class="n">canvas_h</span><span class="o">=</span><span class="n">N_height</span><span class="p">,</span> <span class="n">odd_site</span><span class="o">=</span><span class="n">ODD_SITE</span><span class="p">,</span> <span class="n">n_points</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">render_frame</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">W</span><span class="p">,</span> <span class="n">H</span><span class="p">,</span> <span class="n">subtitled</span><span class="p">,</span> <span class="n">canvas_h</span><span class="o">=</span><span class="n">N_height</span><span class="p">,</span> <span class="n">odd_site</span><span class="o">=</span><span class="n">ODD_SITE</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">"""Frame at time t (s), W x H pixels, as BGRA bytes: the stimulus, zoomed about its centre, and the text.</span>
 
-<span class="sd">    canvas_h: height of the canvas (units), N_height for the landscape frame, PORTRAIT_CANVAS_H for the short.</span>
-<span class="sd">    The width of the canvas is the same in both, so the discs and the heart keep their size relative to the width;</span>
-<span class="sd">    the number of points is the same in both (N_points), so the lattice is more widely spaced on the taller canvas.</span>
+<span class="sd">    canvas_h: height of the canvas (units), N_height.</span>
 <span class="sd">    """</span>
     <span class="n">s</span> <span class="o">=</span> <span class="n">frame_state</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
     <span class="n">surface</span> <span class="o">=</span> <span class="n">cairo</span><span class="o">.</span><span class="n">ImageSurface</span><span class="p">(</span><span class="n">cairo</span><span class="o">.</span><span class="n">FORMAT_ARGB32</span><span class="p">,</span> <span class="n">W</span><span class="p">,</span> <span class="n">H</span><span class="p">)</span>
@@ -1083,7 +1129,7 @@
     <span class="n">cr</span><span class="o">.</span><span class="n">translate</span><span class="p">(</span><span class="n">cx</span><span class="p">,</span> <span class="n">cy</span><span class="p">)</span>
     <span class="n">cr</span><span class="o">.</span><span class="n">scale</span><span class="p">(</span><span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="p">[</span><span class="s1">'zoom'</span><span class="p">]),</span> <span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="p">[</span><span class="s1">'zoom'</span><span class="p">]))</span>
     <span class="n">cr</span><span class="o">.</span><span class="n">translate</span><span class="p">(</span><span class="o">-</span><span class="n">cx</span><span class="p">,</span> <span class="o">-</span><span class="n">cy</span><span class="p">)</span>
-    <span class="n">stimulus</span> <span class="o">=</span> <span class="n">stimulus_at</span><span class="p">(</span><span class="n">t</span><span class="p">)</span> <span class="k">if</span> <span class="n">n_points</span> <span class="ow">is</span> <span class="kc">None</span> <span class="k">else</span> <span class="n">replace</span><span class="p">(</span><span class="n">stimulus_at</span><span class="p">(</span><span class="n">t</span><span class="p">),</span> <span class="n">N_points</span><span class="o">=</span><span class="n">n_points</span><span class="p">)</span>
+    <span class="n">stimulus</span> <span class="o">=</span> <span class="n">stimulus_at</span><span class="p">(</span><span class="n">t</span><span class="p">)</span>
     <span class="n">draw_lattice</span><span class="p">(</span><span class="n">cr</span><span class="p">,</span> <span class="n">stimulus</span><span class="p">,</span> <span class="n">N_height</span><span class="o">=</span><span class="n">canvas_h</span><span class="p">,</span> <span class="n">N_width</span><span class="o">=</span><span class="n">N_width</span><span class="p">,</span> <span class="n">odd_site</span><span class="o">=</span><span class="n">odd_site</span><span class="p">,</span> <span class="n">odd_morph</span><span class="o">=</span><span class="nb">float</span><span class="p">(</span><span class="n">s</span><span class="p">[</span><span class="s1">'morph'</span><span class="p">]),</span> <span class="n">odd_target</span><span class="o">=</span><span class="n">heart_target</span><span class="p">)</span>
     <span class="k">if</span> <span class="n">fixation_radius</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">canvas_h</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mi">0</span><span class="p">:</span>
         <span class="n">cr</span><span class="o">.</span><span class="n">set_source_rgba</span><span class="p">(</span><span class="o">*</span><span class="n">FIXATION</span><span class="p">[</span><span class="s1">'rgb'</span><span class="p">],</span> <span class="n">FIXATION</span><span class="p">[</span><span class="s1">'alpha'</span><span class="p">])</span>
@@ -1105,7 +1151,7 @@
 </div>
 <div class="cell border-box-sizing code_cell rendered" id="cell-id=a1b2c312">
 <div class="input">
-<div class="prompt input_prompt">In [ ]:</div>
+<div class="prompt input_prompt">In [7]:</div>
 <div class="inner_cell">
 <div class="input_area">
 <div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span><span class="w"> </span><span class="nf">cached_file</span><span class="p">(</span><span class="n">name</span><span class="p">,</span> <span class="n">key</span><span class="p">,</span> <span class="n">make</span><span class="p">,</span> <span class="n">recompute</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">ext</span><span class="o">=</span><span class="s1">'mp4'</span><span class="p">):</span>
@@ -1124,7 +1170,7 @@
     <span class="k">return</span> <span class="n">path</span>
 
 
-<span class="k">def</span><span class="w"> </span><span class="nf">render_video</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">subtitled</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="n">W</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="n">H</span><span class="p">,</span> <span class="n">canvas_h</span><span class="o">=</span><span class="n">N_height</span><span class="p">,</span> <span class="n">odd_site</span><span class="o">=</span><span class="n">ODD_SITE</span><span class="p">,</span> <span class="n">n_points</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">render_video</span><span class="p">(</span><span class="n">path</span><span class="p">,</span> <span class="n">subtitled</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="n">W</span><span class="p">,</span> <span class="n">height</span><span class="o">=</span><span class="n">H</span><span class="p">,</span> <span class="n">canvas_h</span><span class="o">=</span><span class="n">N_height</span><span class="p">,</span> <span class="n">odd_site</span><span class="o">=</span><span class="n">ODD_SITE</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">"""Write the frames to path with ffmpeg: H.264, yuv420p, BT.709 tags.</span>
 
 <span class="sd">    The frame is drawn only when its key changes: the title, the stimulus and the call-outs stay still for</span>
@@ -1142,7 +1188,7 @@
         <span class="n">t</span> <span class="o">=</span> <span class="n">i</span> <span class="o">/</span> <span class="n">FPS</span>
         <span class="n">new_key</span> <span class="o">=</span> <span class="n">frame_key</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">subtitled</span><span class="p">,</span> <span class="n">canvas_h</span><span class="p">)</span>
         <span class="k">if</span> <span class="n">new_key</span> <span class="o">!=</span> <span class="n">key</span><span class="p">:</span>
-            <span class="n">key</span><span class="p">,</span> <span class="n">frame</span> <span class="o">=</span> <span class="n">new_key</span><span class="p">,</span> <span class="n">render_frame</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">width</span><span class="p">,</span> <span class="n">height</span><span class="p">,</span> <span class="n">subtitled</span><span class="p">,</span> <span class="n">canvas_h</span><span class="p">,</span> <span class="n">odd_site</span><span class="p">,</span> <span class="n">n_points</span><span class="p">)</span>
+            <span class="n">key</span><span class="p">,</span> <span class="n">frame</span> <span class="o">=</span> <span class="n">new_key</span><span class="p">,</span> <span class="n">render_frame</span><span class="p">(</span><span class="n">t</span><span class="p">,</span> <span class="n">width</span><span class="p">,</span> <span class="n">height</span><span class="p">,</span> <span class="n">subtitled</span><span class="p">,</span> <span class="n">canvas_h</span><span class="p">,</span> <span class="n">odd_site</span><span class="p">)</span>
         <span class="n">proc</span><span class="o">.</span><span class="n">stdin</span><span class="o">.</span><span class="n">write</span><span class="p">(</span><span class="n">frame</span><span class="p">)</span>
     <span class="n">proc</span><span class="o">.</span><span class="n">stdin</span><span class="o">.</span><span class="n">close</span><span class="p">()</span>
     <span class="n">err</span> <span class="o">=</span> <span class="n">proc</span><span class="o">.</span><span class="n">stderr</span><span class="o">.</span><span class="n">read</span><span class="p">()</span><span class="o">.</span><span class="n">decode</span><span class="p">()</span>
@@ -1150,21 +1196,12 @@
         <span class="k">raise</span> <span class="ne">RuntimeError</span><span class="p">(</span><span class="sa">f</span><span class="s1">'ffmpeg failed:</span><span class="se">\n</span><span class="si">{</span><span class="n">err</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 
 
-<span class="k">def</span><span class="w"> </span><span class="nf">silent_video</span><span class="p">(</span><span class="n">subtitled</span><span class="p">,</span> <span class="n">portrait</span><span class="o">=</span><span class="kc">False</span><span class="p">):</span>
-<span class="w">    </span><span class="sd">"""Path of the video without soundtrack, cached: drawing the frames takes most of the time.</span>
-
-<span class="sd">    portrait: the 9:16 frame of a short (PORTRAIT_W x PORTRAIT_H), otherwise the 16:9 frame of the post.</span>
-<span class="sd">    """</span>
-    <span class="n">width</span><span class="p">,</span> <span class="n">height</span><span class="p">,</span> <span class="n">canvas_h</span> <span class="o">=</span> <span class="p">(</span><span class="n">PORTRAIT_W</span><span class="p">,</span> <span class="n">PORTRAIT_H</span><span class="p">,</span> <span class="n">PORTRAIT_CANVAS_H</span><span class="p">)</span> <span class="k">if</span> <span class="n">portrait</span> <span class="k">else</span> <span class="p">(</span><span class="n">W</span><span class="p">,</span> <span class="n">H</span><span class="p">,</span> <span class="n">N_height</span><span class="p">)</span>
-    <span class="n">odd_site</span> <span class="o">=</span> <span class="n">PORTRAIT_ODD_SITE</span> <span class="k">if</span> <span class="n">portrait</span> <span class="k">else</span> <span class="n">ODD_SITE</span>
-    <span class="n">n_points</span> <span class="o">=</span> <span class="n">PORTRAIT_N_POINTS</span> <span class="k">if</span> <span class="n">portrait</span> <span class="k">else</span> <span class="kc">None</span>
-    <span class="n">key</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">VIDEO</span><span class="p">,</span> <span class="n">fps</span><span class="o">=</span><span class="n">FPS</span><span class="p">,</span> <span class="n">W</span><span class="o">=</span><span class="n">width</span><span class="p">,</span> <span class="n">H</span><span class="o">=</span><span class="n">height</span><span class="p">,</span> <span class="n">DEBUG</span><span class="o">=</span><span class="n">DEBUG</span><span class="p">,</span> <span class="n">stimulus</span><span class="o">=</span><span class="n">asdict</span><span class="p">(</span><span class="n">VIDEO_STIMULUS</span><span class="p">),</span> <span class="n">odd_site</span><span class="o">=</span><span class="n">odd_site</span><span class="p">,</span> <span class="n">fixation</span><span class="o">=</span><span class="n">FIXATION</span><span class="p">,</span> <span class="n">frame_rule</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
+<span class="k">def</span><span class="w"> </span><span class="nf">silent_video</span><span class="p">(</span><span class="n">subtitled</span><span class="p">):</span>
+<span class="w">    </span><span class="sd">"""Path of the video without soundtrack, cached: drawing the frames takes most of the time."""</span>
+    <span class="n">key</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">VIDEO</span><span class="p">,</span> <span class="n">fps</span><span class="o">=</span><span class="n">FPS</span><span class="p">,</span> <span class="n">W</span><span class="o">=</span><span class="n">W</span><span class="p">,</span> <span class="n">H</span><span class="o">=</span><span class="n">H</span><span class="p">,</span> <span class="n">DEBUG</span><span class="o">=</span><span class="n">DEBUG</span><span class="p">,</span> <span class="n">stimulus</span><span class="o">=</span><span class="n">asdict</span><span class="p">(</span><span class="n">VIDEO_STIMULUS</span><span class="p">),</span> <span class="n">odd_site</span><span class="o">=</span><span class="n">ODD_SITE</span><span class="p">,</span> <span class="n">fixation</span><span class="o">=</span><span class="n">FIXATION</span><span class="p">,</span> <span class="n">frame_rule</span><span class="o">=</span><span class="mi">3</span><span class="p">,</span>
                <span class="n">mu0</span><span class="o">=</span><span class="n">MU0</span><span class="p">,</span> <span class="n">mu_orange</span><span class="o">=</span><span class="n">MU_ORANGE</span><span class="p">,</span> <span class="n">zoom_max</span><span class="o">=</span><span class="n">ZOOM_MAX</span><span class="p">,</span> <span class="n">timeline</span><span class="o">=</span><span class="n">TIMELINE</span><span class="p">,</span> <span class="n">seed</span><span class="o">=</span><span class="n">SEED</span><span class="p">,</span> <span class="n">subtitled</span><span class="o">=</span><span class="n">subtitled</span><span class="p">,</span>
-               <span class="n">subtitles</span><span class="o">=</span><span class="n">SUBTITLES</span><span class="p">,</span> <span class="n">canvas</span><span class="o">=</span><span class="p">[</span><span class="n">N_width</span><span class="p">,</span> <span class="n">canvas_h</span><span class="p">],</span> <span class="n">title</span><span class="o">=</span><span class="n">TITLE_LINES</span><span class="p">,</span> <span class="n">heart</span><span class="o">=</span><span class="n">HEART_DIGEST</span><span class="p">)</span>
-    <span class="k">if</span> <span class="n">portrait</span><span class="p">:</span>
-        <span class="n">key</span><span class="p">[</span><span class="s1">'n_points'</span><span class="p">]</span> <span class="o">=</span> <span class="n">PORTRAIT_N_POINTS</span>   <span class="c1"># the landscape key is unchanged, so its cached video is still used</span>
-    <span class="k">return</span> <span class="n">cached_file</span><span class="p">(</span><span class="s1">'video_silent'</span><span class="p">,</span> <span class="n">key</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">tmp</span><span class="p">:</span> <span class="n">render_video</span><span class="p">(</span><span class="n">tmp</span><span class="p">,</span> <span class="n">subtitled</span><span class="p">,</span> <span class="n">width</span><span class="p">,</span> <span class="n">height</span><span class="p">,</span> <span class="n">canvas_h</span><span class="p">,</span> <span class="n">odd_site</span><span class="p">,</span> <span class="n">n_points</span><span class="p">))</span>
-
+               <span class="n">subtitles</span><span class="o">=</span><span class="n">SUBTITLES</span><span class="p">,</span> <span class="n">canvas</span><span class="o">=</span><span class="p">[</span><span class="n">N_width</span><span class="p">,</span> <span class="n">N_height</span><span class="p">],</span> <span class="n">title</span><span class="o">=</span><span class="n">TITLE_LINES</span><span class="p">,</span> <span class="n">heart</span><span class="o">=</span><span class="n">HEART_DIGEST</span><span class="p">)</span>
+    <span class="k">return</span> <span class="n">cached_file</span><span class="p">(</span><span class="s1">'video_silent'</span><span class="p">,</span> <span class="n">key</span><span class="p">,</span> <span class="k">lambda</span> <span class="n">tmp</span><span class="p">:</span> <span class="n">render_video</span><span class="p">(</span><span class="n">tmp</span><span class="p">,</span> <span class="n">subtitled</span><span class="p">))</span>
 
 <span class="k">def</span><span class="w"> </span><span class="nf">synth_music</span><span class="p">(</span><span class="n">duration</span><span class="p">,</span> <span class="n">seed</span><span class="p">,</span> <span class="n">fs</span><span class="o">=</span><span class="n">SAMPLE_RATE</span><span class="p">):</span>
 <span class="w">    </span><span class="sd">"""Soft, slow pad that follows the timeline: float array (2, N) with a peak at MUSIC_PEAK_DB.</span>
@@ -1333,7 +1370,7 @@
 </div>
 <div class="cell border-box-sizing code_cell rendered" id="cell-id=a1b2c313">
 <div class="input">
-<div class="prompt input_prompt">In [ ]:</div>
+<div class="prompt input_prompt">In [8]:</div>
 <div class="inner_cell">
 <div class="input_area">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Outputs: the two videos with the bed, and the audiovideo with the cleaned voice-over on top.</span>
@@ -1354,14 +1391,42 @@
     <span class="n">out</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">OUT_DIR</span><span class="p">,</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">DATE</span><span class="si">}</span><span class="s1">-pale-blue-dots_audiovideo</span><span class="si">{</span><span class="n">SUFFIX</span><span class="si">}</span><span class="s1">.mp4'</span><span class="p">)</span>
     <span class="n">mux_audio</span><span class="p">(</span><span class="n">silent_video</span><span class="p">(</span><span class="kc">True</span><span class="p">),</span> <span class="n">bed_path</span><span class="p">,</span> <span class="n">out</span><span class="p">,</span> <span class="n">voice</span><span class="o">=</span><span class="n">enhanced_voice</span><span class="p">(</span><span class="n">voice_path</span><span class="p">))</span>
     <span class="nb">print</span><span class="p">(</span><span class="n">out</span><span class="p">)</span>
-    <span class="n">out</span> <span class="o">=</span> <span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">OUT_DIR</span><span class="p">,</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">DATE</span><span class="si">}</span><span class="s1">-pale-blue-dots_audiovideo_portrait</span><span class="si">{</span><span class="n">SUFFIX</span><span class="si">}</span><span class="s1">.mp4'</span><span class="p">)</span>   <span class="c1"># for a short: no subtitles, 9:16</span>
-    <span class="n">mux_audio</span><span class="p">(</span><span class="n">silent_video</span><span class="p">(</span><span class="kc">False</span><span class="p">,</span> <span class="n">portrait</span><span class="o">=</span><span class="kc">True</span><span class="p">),</span> <span class="n">bed_path</span><span class="p">,</span> <span class="n">out</span><span class="p">,</span> <span class="n">voice</span><span class="o">=</span><span class="n">enhanced_voice</span><span class="p">(</span><span class="n">voice_path</span><span class="p">))</span>
-    <span class="nb">print</span><span class="p">(</span><span class="n">out</span><span class="p">)</span>
 <span class="k">else</span><span class="p">:</span>
     <span class="nb">print</span><span class="p">(</span><span class="s1">'no recorded voice-over found: no audiovideo file'</span><span class="p">)</span>
 
 <span class="n">Video</span><span class="p">(</span><span class="n">url</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">OUT_DIR</span><span class="p">,</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">DATE</span><span class="si">}</span><span class="s1">-pale-blue-dots_</span><span class="si">{</span><span class="s2">"audiovideo"</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="n">voice_path</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s2">"video"</span><span class="si">}{</span><span class="n">SUFFIX</span><span class="si">}</span><span class="s1">.mp4'</span><span class="p">),</span> <span class="n">embed</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">640</span><span class="p">)</span>
 </pre></div>
+</div>
+</div>
+</div>
+<div class="output_wrapper">
+<div class="output">
+<div class="output_area">
+<div class="prompt"></div>
+<div class="output_subarea output_stream output_stdout output_text">
+<pre>../files/2026-12-14-pale-blue-dots/2026-12-14-pale-blue-dots_video.mp4
+</pre>
+</div>
+</div>
+<div class="output_area">
+<div class="prompt"></div>
+<div class="output_subarea output_stream output_stdout output_text">
+<pre>../files/2026-12-14-pale-blue-dots/2026-12-14-pale-blue-dots_video_subtitled.mp4
+</pre>
+</div>
+</div>
+<div class="output_area">
+<div class="prompt"></div>
+<div class="output_subarea output_stream output_stdout output_text">
+<pre>../files/2026-12-14-pale-blue-dots/2026-12-14-pale-blue-dots_audiovideo.mp4
+</pre>
+</div>
+</div>
+<div class="output_area">
+<div class="prompt output_prompt">Out[8]:</div>
+<div class="output_html rendered_html output_subarea output_execute_result"><video controls="" src="../files/2026-12-14-pale-blue-dots/2026-12-14-pale-blue-dots_audiovideo.mp4" width="640">
+      Your browser does not support the <code>video</code> element.
+    </video></div>
 </div>
 </div>
 </div>
@@ -1378,12 +1443,46 @@
 </div>
 <div class="cell border-box-sizing code_cell rendered" id="cell-id=a1b2c316">
 <div class="input">
-<div class="prompt input_prompt">In [ ]:</div>
+<div class="prompt input_prompt">In [9]:</div>
 <div class="inner_cell">
 <div class="input_area">
 <div class="highlight hl-ipython3"><pre><span></span><span class="o">%</span><span class="k">load_ext</span> watermark
 <span class="o">%</span><span class="k">watermark</span> -i -h -m -v -p numpy,matplotlib,lambda2color -r -g -b
 </pre></div>
+</div>
+</div>
+</div>
+<div class="output_wrapper">
+<div class="output">
+<div class="output_area">
+<div class="prompt"></div>
+<div class="output_subarea output_stream output_stdout output_text">
+<pre>Python implementation: CPython
+Python version       : 3.15.3
+IPython version      : 9.18.1
+
+numpy       : 2.5.5
+matplotlib  : 3.11.2
+lambda2color: 0.8.2
+
+Compiler    : Clang 21.0.0 (clang-2100.4.1.1)
+OS          : Darwin
+Release     : 27.2.0
+Machine     : arm64
+Processor   : arm
+CPU cores   : 32
+Architecture: 64bit
+
+Hostname: gaia.local
+
+Git hash: 922a47e386a9e38994aaaf4fe66a1d410a6683b3
+
+Git repo: https://github.com/laurentperrinet/sciblog
+
+Git branch: master
+
+</pre>
+</div>
 </div>
 </div>
 </div>
